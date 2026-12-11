@@ -1,0 +1,836 @@
+[
+ {
+  "id": "seed-20261211-group-1",
+  "name": "猴子飞镖 第1组（种子 20261211）",
+  "seed": 20261211,
+  "created": "2026-12-11",
+  "note": "2026-12-11 聊天实验第 1 轮抽签",
+  "groups": 1,
+  "holdings": [
+   {
+    "ticker": "INTU",
+    "company": "Intuit Inc. Common Stock",
+    "marketCap": 73589628928,
+    "pe": 15.9,
+    "rank": 1,
+    "weight": 0.1409
+   },
+   {
+    "ticker": "SMCI",
+    "company": "Super Micro Computer Inc. Common Stock",
+    "marketCap": 14746916864,
+    "pe": 4.72,
+    "rank": 2,
+    "weight": 0.1318
+   },
+   {
+    "ticker": "MRNA",
+    "company": "Moderna Inc. Common Stock",
+    "marketCap": 96583024640,
+    "pe": null,
+    "rank": 3,
+    "weight": 0.1227
+   },
+   {
+    "ticker": "WSE",
+    "company": "Wise Group plc Class A Ordinary Shares",
+    "marketCap": 11217920000,
+    "pe": 23.82,
+    "rank": 4,
+    "weight": 0.1136
+   },
+   {
+    "ticker": "DDOG",
+    "company": "Datadog Inc. Class A Common Stock",
+    "marketCap": 62969434112,
+    "pe": 242.24,
+    "rank": 5,
+    "weight": 0.1045
+   },
+   {
+    "ticker": "ON",
+    "company": "ON Semiconductor Corporation Common Stock",
+    "marketCap": 24007174144,
+    "pe": 36.49,
+    "rank": 6,
+    "weight": 0.0955
+   },
+   {
+    "ticker": "CBRS",
+    "company": "Cerebras Systems Inc. Class A Common Stock",
+    "marketCap": 24468008960,
+    "pe": null,
+    "rank": 7,
+    "weight": 0.0864
+   },
+   {
+    "ticker": "AAON",
+    "company": "AAON Inc. Common Stock",
+    "marketCap": 6818827264,
+    "pe": 35.49,
+    "rank": 8,
+    "weight": 0.0773
+   },
+   {
+    "ticker": "PRAX",
+    "company": "Praxis Precision Medicines Inc. Common Stock",
+    "marketCap": 10289245184,
+    "pe": null,
+    "rank": 9,
+    "weight": 0.0682
+   },
+   {
+    "ticker": "BRZE",
+    "company": "Braze Inc. Class A Common Stock",
+    "marketCap": 5337885184,
+    "pe": null,
+    "rank": 10,
+    "weight": 0.0591
+   }
+  ],
+  "createdAt": "2026-12-11T00:00:00.000Z"
+ },
+ {
+  "id": "seed-20261211-group-2",
+  "name": "猴子飞镖 第2组（种子 20261211）",
+  "seed": 20261211,
+  "created": "2026-12-11",
+  "note": "2026-12-11 聊天实验第 1 轮抽签",
+  "groups": 1,
+  "holdings": [
+   {
+    "ticker": "JD",
+    "company": "JD.com Inc. American Depositary Shares",
+    "marketCap": 35626188800,
+    "pe": 16.18,
+    "rank": 1,
+    "weight": 0.1409
+   },
+   {
+    "ticker": "IESC",
+    "company": "IES Holdings Inc. Common Stock",
+    "marketCap": 7106319360,
+    "pe": 13.45,
+    "rank": 2,
+    "weight": 0.1318
+   },
+   {
+    "ticker": "RVMD",
+    "company": "Revolution Medicines Inc. Common Stock",
+    "marketCap": 39157559296,
+    "pe": null,
+    "rank": 3,
+    "weight": 0.1227
+   },
+   {
+    "ticker": "CPB",
+    "company": "The Campbell's Company Common Stock",
+    "marketCap": 6574385664,
+    "pe": 17.45,
+    "rank": 4,
+    "weight": 0.1136
+   },
+   {
+    "ticker": "RKLB",
+    "company": "Rocket Lab Corporation Common Stock",
+    "marketCap": 38137331712,
+    "pe": null,
+    "rank": 5,
+    "weight": 0.1045
+   },
+   {
+    "ticker": "ACIW",
+    "company": "ACI Worldwide Inc. Common Stock",
+    "marketCap": 4605942784,
+    "pe": 29.28,
+    "rank": 6,
+    "weight": 0.0955
+   },
+   {
+    "ticker": "SAIL",
+    "company": "SailPoint Inc. Common Stock",
+    "marketCap": 13347912704,
+    "pe": null,
+    "rank": 7,
+    "weight": 0.0864
+   },
+   {
+    "ticker": "PRAX",
+    "company": "Praxis Precision Medicines Inc. Common Stock",
+    "marketCap": 10289245184,
+    "pe": null,
+    "rank": 8,
+    "weight": 0.0773
+   },
+   {
+    "ticker": "CCC",
+    "company": "CCC Intelligent Solutions Holdings Inc. Common Stock",
+    "marketCap": 4559956992,
+    "pe": 64.25,
+    "rank": 9,
+    "weight": 0.0682
+   },
+   {
+    "ticker": "EXTR",
+    "company": "Extreme Networks Inc. Common Stock",
+    "marketCap": 3761242880,
+    "pe": 66.67,
+    "rank": 10,
+    "weight": 0.0591
+   }
+  ],
+  "createdAt": "2026-12-11T00:00:00.000Z"
+ },
+ {
+  "id": "seed-20261211-group-3",
+  "name": "猴子飞镖 第3组（种子 20261211）",
+  "seed": 20261211,
+  "created": "2026-12-11",
+  "note": "2026-12-11 聊天实验第 1 轮抽签",
+  "groups": 1,
+  "holdings": [
+   {
+    "ticker": "ASND",
+    "company": "Ascendis Pharma A/S Ordinary Share",
+    "marketCap": 17456195584,
+    "pe": 17.33,
+    "rank": 1,
+    "weight": 0.1409
+   },
+   {
+    "ticker": "KMB",
+    "company": "Kimberly-Clark Corporation Common Stock",
+    "marketCap": 63681085440,
+    "pe": 20.03,
+    "rank": 2,
+    "weight": 0.1318
+   },
+   {
+    "ticker": "AEP",
+    "company": "American Electric Power Company Inc. Common Stock",
+    "marketCap": 67559383040,
+    "pe": 20.27,
+    "rank": 3,
+    "weight": 0.1227
+   },
+   {
+    "ticker": "RELY",
+    "company": "Remitly Global Inc. Common Stock",
+    "marketCap": 5200505344,
+    "pe": 14.82,
+    "rank": 4,
+    "weight": 0.1136
+   },
+   {
+    "ticker": "RUSHA",
+    "company": "Rush Enterprises Inc. Common Stock Cl A",
+    "marketCap": 5273465856,
+    "pe": 19.07,
+    "rank": 5,
+    "weight": 0.1045
+   },
+   {
+    "ticker": "LSCC",
+    "company": "Lattice Semiconductor Corporation Common Stock",
+    "marketCap": 19449364480,
+    "pe": 441.13,
+    "rank": 6,
+    "weight": 0.0955
+   },
+   {
+    "ticker": "AGNC",
+    "company": "AGNC Investment Corp. Common Stock",
+    "marketCap": 10114017280,
+    "pe": 397,
+    "rank": 7,
+    "weight": 0.0864
+   },
+   {
+    "ticker": "MMED",
+    "company": "MiniMed Group Inc. Common Stock",
+    "marketCap": 5441181184,
+    "pe": null,
+    "rank": 8,
+    "weight": 0.0773
+   },
+   {
+    "ticker": "LBTYK",
+    "company": "Liberty Global Ltd. Class C Common Shares",
+    "marketCap": 3659632896,
+    "pe": null,
+    "rank": 9,
+    "weight": 0.0682
+   },
+   {
+    "ticker": "ABCL",
+    "company": "AbCellera Biologics Inc. Common Shares",
+    "marketCap": 3615660032,
+    "pe": null,
+    "rank": 10,
+    "weight": 0.0591
+   }
+  ],
+  "createdAt": "2026-12-11T00:00:00.000Z"
+ },
+ {
+  "id": "seed-20261211-group-4",
+  "name": "猴子飞镖 第4组（种子 20261211）",
+  "seed": 20261211,
+  "created": "2026-12-11",
+  "note": "2026-12-11 聊天实验第 1 轮抽签",
+  "groups": 1,
+  "holdings": [
+   {
+    "ticker": "ECHO",
+    "company": "EchoStar  Corporation Common Stock",
+    "marketCap": 27407233024,
+    "pe": 3.33,
+    "rank": 1,
+    "weight": 0.1409
+   },
+   {
+    "ticker": "AVT",
+    "company": "Avnet Inc. Common Stock",
+    "marketCap": 6076336640,
+    "pe": 10.91,
+    "rank": 2,
+    "weight": 0.1318
+   },
+   {
+    "ticker": "WMG",
+    "company": "Warner Music Group Corp. Class A Common Stock",
+    "marketCap": 17579470848,
+    "pe": 24.22,
+    "rank": 3,
+    "weight": 0.1227
+   },
+   {
+    "ticker": "RGLD",
+    "company": "Royal Gold Inc. Common Stock",
+    "marketCap": 22117660672,
+    "pe": 25.47,
+    "rank": 4,
+    "weight": 0.1136
+   },
+   {
+    "ticker": "VRTX",
+    "company": "Vertex Pharmaceuticals Incorporated Common Stock",
+    "marketCap": 133000798208,
+    "pe": 34.13,
+    "rank": 5,
+    "weight": 0.1045
+   },
+   {
+    "ticker": "UFPI",
+    "company": "UFP Industries Inc. Common Stock",
+    "marketCap": 4173813504,
+    "pe": 18.6,
+    "rank": 6,
+    "weight": 0.0955
+   },
+   {
+    "ticker": "CVCO",
+    "company": "Cavco Industries Inc. Common Stock When Issued",
+    "marketCap": 5140226560,
+    "pe": 28.84,
+    "rank": 7,
+    "weight": 0.0864
+   },
+   {
+    "ticker": "ORKA",
+    "company": "Oruka Therapeutics Inc. Common Stock",
+    "marketCap": 6424134144,
+    "pe": null,
+    "rank": 8,
+    "weight": 0.0773
+   },
+   {
+    "ticker": "IONS",
+    "company": "Ionis Pharmaceuticals Inc. Common Stock",
+    "marketCap": 4819815424,
+    "pe": null,
+    "rank": 9,
+    "weight": 0.0682
+   },
+   {
+    "ticker": "DOO",
+    "company": "BRP Inc. Common Subordinate Voting Shares",
+    "marketCap": 3745703168,
+    "pe": 56.64,
+    "rank": 10,
+    "weight": 0.0591
+   }
+  ],
+  "createdAt": "2026-12-11T00:00:00.000Z"
+ },
+ {
+  "id": "seed-20261211-group-5",
+  "name": "猴子飞镖 第5组（种子 20261211）",
+  "seed": 20261211,
+  "created": "2026-12-11",
+  "note": "2026-12-11 聊天实验第 1 轮抽签",
+  "groups": 1,
+  "holdings": [
+   {
+    "ticker": "KDP",
+    "company": "Keurig Dr Pepper Inc. Common Stock",
+    "marketCap": 47239778304,
+    "pe": 31.22,
+    "rank": 1,
+    "weight": 0.1409
+   },
+   {
+    "ticker": "TSCO",
+    "company": "Tractor Supply Company Common Stock",
+    "marketCap": 17947836416,
+    "pe": 18.81,
+    "rank": 2,
+    "weight": 0.1318
+   },
+   {
+    "ticker": "SFM",
+    "company": "Sprouts Farmers Market Inc. Common Stock",
+    "marketCap": 4637456384,
+    "pe": 9.61,
+    "rank": 3,
+    "weight": 0.1227
+   },
+   {
+    "ticker": "CRUS",
+    "company": "Cirrus Logic Inc. Common Stock",
+    "marketCap": 5136788480,
+    "pe": 13.11,
+    "rank": 4,
+    "weight": 0.1136
+   },
+   {
+    "ticker": "CRWD",
+    "company": "CrowdStrike Holdings Inc. Class A Common Stock",
+    "marketCap": 241747034112,
+    "pe": 2132.45,
+    "rank": 5,
+    "weight": 0.1045
+   },
+   {
+    "ticker": "ON",
+    "company": "ON Semiconductor Corporation Common Stock",
+    "marketCap": 24007174144,
+    "pe": 36.49,
+    "rank": 6,
+    "weight": 0.0955
+   },
+   {
+    "ticker": "FWONK",
+    "company": "Liberty Media Corporation Series C Common Stock",
+    "marketCap": 28436795392,
+    "pe": 110.59,
+    "rank": 7,
+    "weight": 0.0864
+   },
+   {
+    "ticker": "ACIW",
+    "company": "ACI Worldwide Inc. Common Stock",
+    "marketCap": 4605942784,
+    "pe": 29.28,
+    "rank": 8,
+    "weight": 0.0773
+   },
+   {
+    "ticker": "DNTH",
+    "company": "Dianthus Therapeutics Inc. Common Stock",
+    "marketCap": 5318735360,
+    "pe": null,
+    "rank": 9,
+    "weight": 0.0682
+   },
+   {
+    "ticker": "ABCL",
+    "company": "AbCellera Biologics Inc. Common Shares",
+    "marketCap": 3615660032,
+    "pe": null,
+    "rank": 10,
+    "weight": 0.0591
+   }
+  ],
+  "createdAt": "2026-12-11T00:00:00.000Z"
+ },
+ {
+  "id": "seed-20261211-merged",
+  "name": "猴子飞镖 合并ETF（种子 20261211）",
+  "seed": 20261211,
+  "created": "2026-12-11",
+  "note": "5 组等权合并；2026-07-01→2026-12-10 回测总收益 +2.41%",
+  "groups": 5,
+  "holdings": [
+   {
+    "ticker": "ON",
+    "company": "ON Semiconductor Corporation Common Stock",
+    "marketCap": 24007174144,
+    "pe": 36.49,
+    "weight": 0.0382,
+    "rank": 1
+   },
+   {
+    "ticker": "ACIW",
+    "company": "ACI Worldwide Inc. Common Stock",
+    "marketCap": 4605942784,
+    "pe": 29.28,
+    "weight": 0.0346,
+    "rank": 2
+   },
+   {
+    "ticker": "PRAX",
+    "company": "Praxis Precision Medicines Inc. Common Stock",
+    "marketCap": 10289245184,
+    "pe": null,
+    "weight": 0.0291,
+    "rank": 3
+   },
+   {
+    "ticker": "INTU",
+    "company": "Intuit Inc. Common Stock",
+    "marketCap": 73589628928,
+    "pe": 15.9,
+    "weight": 0.0282,
+    "rank": 4
+   },
+   {
+    "ticker": "JD",
+    "company": "JD.com Inc. American Depositary Shares",
+    "marketCap": 35626188800,
+    "pe": 16.18,
+    "weight": 0.0282,
+    "rank": 5
+   },
+   {
+    "ticker": "ASND",
+    "company": "Ascendis Pharma A/S Ordinary Share",
+    "marketCap": 17456195584,
+    "pe": 17.33,
+    "weight": 0.0282,
+    "rank": 6
+   },
+   {
+    "ticker": "ECHO",
+    "company": "EchoStar  Corporation Common Stock",
+    "marketCap": 27407233024,
+    "pe": 3.33,
+    "weight": 0.0282,
+    "rank": 7
+   },
+   {
+    "ticker": "KDP",
+    "company": "Keurig Dr Pepper Inc. Common Stock",
+    "marketCap": 47239778304,
+    "pe": 31.22,
+    "weight": 0.0282,
+    "rank": 8
+   },
+   {
+    "ticker": "SMCI",
+    "company": "Super Micro Computer Inc. Common Stock",
+    "marketCap": 14746916864,
+    "pe": 4.72,
+    "weight": 0.0264,
+    "rank": 9
+   },
+   {
+    "ticker": "IESC",
+    "company": "IES Holdings Inc. Common Stock",
+    "marketCap": 7106319360,
+    "pe": 13.45,
+    "weight": 0.0264,
+    "rank": 10
+   },
+   {
+    "ticker": "KMB",
+    "company": "Kimberly-Clark Corporation Common Stock",
+    "marketCap": 63681085440,
+    "pe": 20.03,
+    "weight": 0.0264,
+    "rank": 11
+   },
+   {
+    "ticker": "AVT",
+    "company": "Avnet Inc. Common Stock",
+    "marketCap": 6076336640,
+    "pe": 10.91,
+    "weight": 0.0264,
+    "rank": 12
+   },
+   {
+    "ticker": "TSCO",
+    "company": "Tractor Supply Company Common Stock",
+    "marketCap": 17947836416,
+    "pe": 18.81,
+    "weight": 0.0264,
+    "rank": 13
+   },
+   {
+    "ticker": "MRNA",
+    "company": "Moderna Inc. Common Stock",
+    "marketCap": 96583024640,
+    "pe": null,
+    "weight": 0.0245,
+    "rank": 14
+   },
+   {
+    "ticker": "RVMD",
+    "company": "Revolution Medicines Inc. Common Stock",
+    "marketCap": 39157559296,
+    "pe": null,
+    "weight": 0.0245,
+    "rank": 15
+   },
+   {
+    "ticker": "AEP",
+    "company": "American Electric Power Company Inc. Common Stock",
+    "marketCap": 67559383040,
+    "pe": 20.27,
+    "weight": 0.0245,
+    "rank": 16
+   },
+   {
+    "ticker": "WMG",
+    "company": "Warner Music Group Corp. Class A Common Stock",
+    "marketCap": 17579470848,
+    "pe": 24.22,
+    "weight": 0.0245,
+    "rank": 17
+   },
+   {
+    "ticker": "SFM",
+    "company": "Sprouts Farmers Market Inc. Common Stock",
+    "marketCap": 4637456384,
+    "pe": 9.61,
+    "weight": 0.0245,
+    "rank": 18
+   },
+   {
+    "ticker": "ABCL",
+    "company": "AbCellera Biologics Inc. Common Shares",
+    "marketCap": 3615660032,
+    "pe": null,
+    "weight": 0.0236,
+    "rank": 19
+   },
+   {
+    "ticker": "WSE",
+    "company": "Wise Group plc Class A Ordinary Shares",
+    "marketCap": 11217920000,
+    "pe": 23.82,
+    "weight": 0.0227,
+    "rank": 20
+   },
+   {
+    "ticker": "CPB",
+    "company": "The Campbell's Company Common Stock",
+    "marketCap": 6574385664,
+    "pe": 17.45,
+    "weight": 0.0227,
+    "rank": 21
+   },
+   {
+    "ticker": "RELY",
+    "company": "Remitly Global Inc. Common Stock",
+    "marketCap": 5200505344,
+    "pe": 14.82,
+    "weight": 0.0227,
+    "rank": 22
+   },
+   {
+    "ticker": "RGLD",
+    "company": "Royal Gold Inc. Common Stock",
+    "marketCap": 22117660672,
+    "pe": 25.47,
+    "weight": 0.0227,
+    "rank": 23
+   },
+   {
+    "ticker": "CRUS",
+    "company": "Cirrus Logic Inc. Common Stock",
+    "marketCap": 5136788480,
+    "pe": 13.11,
+    "weight": 0.0227,
+    "rank": 24
+   },
+   {
+    "ticker": "DDOG",
+    "company": "Datadog Inc. Class A Common Stock",
+    "marketCap": 62969434112,
+    "pe": 242.24,
+    "weight": 0.0209,
+    "rank": 25
+   },
+   {
+    "ticker": "RKLB",
+    "company": "Rocket Lab Corporation Common Stock",
+    "marketCap": 38137331712,
+    "pe": null,
+    "weight": 0.0209,
+    "rank": 26
+   },
+   {
+    "ticker": "RUSHA",
+    "company": "Rush Enterprises Inc. Common Stock Cl A",
+    "marketCap": 5273465856,
+    "pe": 19.07,
+    "weight": 0.0209,
+    "rank": 27
+   },
+   {
+    "ticker": "VRTX",
+    "company": "Vertex Pharmaceuticals Incorporated Common Stock",
+    "marketCap": 133000798208,
+    "pe": 34.13,
+    "weight": 0.0209,
+    "rank": 28
+   },
+   {
+    "ticker": "CRWD",
+    "company": "CrowdStrike Holdings Inc. Class A Common Stock",
+    "marketCap": 241747034112,
+    "pe": 2132.45,
+    "weight": 0.0209,
+    "rank": 29
+   },
+   {
+    "ticker": "LSCC",
+    "company": "Lattice Semiconductor Corporation Common Stock",
+    "marketCap": 19449364480,
+    "pe": 441.13,
+    "weight": 0.0191,
+    "rank": 30
+   },
+   {
+    "ticker": "UFPI",
+    "company": "UFP Industries Inc. Common Stock",
+    "marketCap": 4173813504,
+    "pe": 18.6,
+    "weight": 0.0191,
+    "rank": 31
+   },
+   {
+    "ticker": "CBRS",
+    "company": "Cerebras Systems Inc. Class A Common Stock",
+    "marketCap": 24468008960,
+    "pe": null,
+    "weight": 0.0173,
+    "rank": 32
+   },
+   {
+    "ticker": "SAIL",
+    "company": "SailPoint Inc. Common Stock",
+    "marketCap": 13347912704,
+    "pe": null,
+    "weight": 0.0173,
+    "rank": 33
+   },
+   {
+    "ticker": "AGNC",
+    "company": "AGNC Investment Corp. Common Stock",
+    "marketCap": 10114017280,
+    "pe": 397,
+    "weight": 0.0173,
+    "rank": 34
+   },
+   {
+    "ticker": "CVCO",
+    "company": "Cavco Industries Inc. Common Stock When Issued",
+    "marketCap": 5140226560,
+    "pe": 28.84,
+    "weight": 0.0173,
+    "rank": 35
+   },
+   {
+    "ticker": "FWONK",
+    "company": "Liberty Media Corporation Series C Common Stock",
+    "marketCap": 28436795392,
+    "pe": 110.59,
+    "weight": 0.0173,
+    "rank": 36
+   },
+   {
+    "ticker": "AAON",
+    "company": "AAON Inc. Common Stock",
+    "marketCap": 6818827264,
+    "pe": 35.49,
+    "weight": 0.0155,
+    "rank": 37
+   },
+   {
+    "ticker": "MMED",
+    "company": "MiniMed Group Inc. Common Stock",
+    "marketCap": 5441181184,
+    "pe": null,
+    "weight": 0.0155,
+    "rank": 38
+   },
+   {
+    "ticker": "ORKA",
+    "company": "Oruka Therapeutics Inc. Common Stock",
+    "marketCap": 6424134144,
+    "pe": null,
+    "weight": 0.0155,
+    "rank": 39
+   },
+   {
+    "ticker": "CCC",
+    "company": "CCC Intelligent Solutions Holdings Inc. Common Stock",
+    "marketCap": 4559956992,
+    "pe": 64.25,
+    "weight": 0.0136,
+    "rank": 40
+   },
+   {
+    "ticker": "LBTYK",
+    "company": "Liberty Global Ltd. Class C Common Shares",
+    "marketCap": 3659632896,
+    "pe": null,
+    "weight": 0.0136,
+    "rank": 41
+   },
+   {
+    "ticker": "IONS",
+    "company": "Ionis Pharmaceuticals Inc. Common Stock",
+    "marketCap": 4819815424,
+    "pe": null,
+    "weight": 0.0136,
+    "rank": 42
+   },
+   {
+    "ticker": "DNTH",
+    "company": "Dianthus Therapeutics Inc. Common Stock",
+    "marketCap": 5318735360,
+    "pe": null,
+    "weight": 0.0136,
+    "rank": 43
+   },
+   {
+    "ticker": "BRZE",
+    "company": "Braze Inc. Class A Common Stock",
+    "marketCap": 5337885184,
+    "pe": null,
+    "weight": 0.0118,
+    "rank": 44
+   },
+   {
+    "ticker": "EXTR",
+    "company": "Extreme Networks Inc. Common Stock",
+    "marketCap": 3761242880,
+    "pe": 66.67,
+    "weight": 0.0118,
+    "rank": 45
+   },
+   {
+    "ticker": "DOO",
+    "company": "BRP Inc. Common Subordinate Voting Shares",
+    "marketCap": 3745703168,
+    "pe": 56.64,
+    "weight": 0.0118,
+    "rank": 46
+   }
+  ],
+  "createdAt": "2026-12-11T00:00:00.000Z"
+ }
+]

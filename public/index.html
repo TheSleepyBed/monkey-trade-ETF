@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>猴子飞镖 ETF · Monkey Dart ETF</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="https://unpkg.com/lightweight-charts/dist/lightweight-charts.standalone.production.js"></script>
+</head>
+<body>
+  <!-- flowing ticker background -->
+  <div class="aurora"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+  <div id="ticker-bg" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <div id="sidebar-backdrop" aria-hidden="true"></div>
+  <aside id="sidebar" class="glass" aria-label="主导航">
+    <div class="sidebar-brand">
+      <div class="logo">🐒<span class="dart">🎯</span></div>
+      <div>
+        <div class="brand-name">猴子飞镖 ETF</div>
+        <div class="brand-sub">Monkey Dart ETF</div>
+      </div>
+    </div>
+    <nav aria-label="模块导航">
+      <a class="nav-link" data-route="home" href="#/home">🏠 首页</a>
+      <a class="nav-link" data-route="dart" href="#/dart">🎯 掷飞镖</a>
+      <a class="nav-link" data-route="backtest" href="#/backtest">🧪 回测实验室</a>
+      <a class="nav-link" data-route="charting" href="#/charting">📈 K 线图表</a>
+      <a class="nav-link" data-route="portfolios" href="#/portfolios">💾 已保存的组合</a>
+      <a class="nav-link" data-route="docs" href="#/docs">📚 API 与文档</a>
+    </nav>
+    <div class="sidebar-foot">
+      <span class="chip" id="universe-chip">股票池加载中…</span>
+      <div id="last-updated" class="dim small">数据更新时间：加载中…</div>
+      <button id="refresh-btn" class="btn ghost">🔄 手动刷新</button>
+    </div>
+  </aside>
+
+  <div class="app">
+    <header class="topbar glass">
+      <button id="hamburger" class="hamburger" aria-label="打开菜单">☰</button>
+      <h1 id="nav-title">🏠 首页</h1>
+      <span class="chip dim topbar-note">数据 · Yahoo Finance（免 key）</span>
+    </header>
+    <main id="view" aria-live="polite"></main>
+    <footer>
+      <p>数据来源：Yahoo Finance 日线（分红调整价，无需 API key）· 股票池：纳斯达克官方筛选器（每日可刷新）· 图表：TradingView Lightweight Charts（Apache-2.0）</p>
+      <p class="dim small">买入持有、不调仓；回测买在区间开始前一交易日收盘；夏普比率按无风险利率 0 计算；不含手续费、滑点与税。投资有风险，本工具仅供学习研究。</p>
+    </footer>
+  </div>
+
+  <nav class="bottom-nav" aria-label="移动端导航">
+    <a data-route="home" href="#/home">🏠<span>首页</span></a>
+    <a data-route="dart" href="#/dart">🎯<span>掷飞镖</span></a>
+    <a data-route="backtest" href="#/backtest">🧪<span>回测</span></a>
+    <a data-route="charting" href="#/charting">📈<span>图表</span></a>
+    <a data-route="portfolios" href="#/portfolios">💾<span>组合</span></a>
+    <a data-route="docs" href="#/docs">📚<span>文档</span></a>
+  </nav>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+# Monkey Dart ETF (v2) — one-command deployment.
+#   cp .env.example .env   # optional: adjust PORT etc.
+#   docker compose up -d --build
+#   curl http://localhost:3000/api/health
+services:
+  app:
+    build: .
+    image: monkey-dart-etf:v2
+    container_name: monkey-dart-etf
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      # Defaults if .env is absent; .env values take precedence.
+      PORT: ${PORT:-3000}
+      HOST: ${HOST:-0.0.0.0}
+    ports:
+      - "${PORT:-3000}:3000"
+    volumes:
+      # Persist portfolios + history cache across container rebuilds.
+      - ./data:/app/data
+      # Persist daily log files.
+      - ./logs:/app/logs

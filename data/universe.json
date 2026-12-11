@@ -1,0 +1,2507 @@
+{
+ "as_of": "2026-12-11",
+ "source": "Nasdaq official stock screener API (api.nasdaq.com/api/screener/stocks, exchange=nasdaq)",
+ "count": 500,
+ "tickers": [
+  {
+   "ticker": "AAPL",
+   "company": "Apple Inc. Common Stock",
+   "marketCap": 4961141612980.0
+  },
+  {
+   "ticker": "GOOGL",
+   "company": "Alphabet Inc. Class A Common Stock",
+   "marketCap": 3342738600000.0
+  },
+  {
+   "ticker": "GOOG",
+   "company": "Alphabet Inc. Class C Capital Stock",
+   "marketCap": 3298971960000.0
+  },
+  {
+   "ticker": "MSFT",
+   "company": "Microsoft Corporation Common Stock",
+   "marketCap": 3277031131907.0
+  },
+  {
+   "ticker": "NVDA",
+   "company": "NVIDIA Corporation Common Stock",
+   "marketCap": 3024791000000.0
+  },
+  {
+   "ticker": "AMZN",
+   "company": "Amazon.com Inc. Common Stock",
+   "marketCap": 2702203262669.0
+  },
+  {
+   "ticker": "SPCX",
+   "company": "Space Exploration Technologies Corp. Class A Common Stock",
+   "marketCap": 1890076636382.0
+  },
+  {
+   "ticker": "META",
+   "company": "Meta Platforms Inc. Class A Common Stock",
+   "marketCap": 1659946382461.0
+  },
+  {
+   "ticker": "AVGO",
+   "company": "Broadcom Inc. Common Stock",
+   "marketCap": 1538254487698.0
+  },
+  {
+   "ticker": "ANT",
+   "company": "Anthropic PBC Class A Common Stock",
+   "marketCap": 1534271682553.0
+  },
+  {
+   "ticker": "TSLA",
+   "company": "Tesla Inc. Common Stock",
+   "marketCap": 1374769213619.0
+  },
+  {
+   "ticker": "WMT",
+   "company": "Walmart Inc. Common Stock",
+   "marketCap": 986878903388.0
+  },
+  {
+   "ticker": "SKHY",
+   "company": "SK hynix Inc. American Depositary Shares",
+   "marketCap": 907947753350.0
+  },
+  {
+   "ticker": "MU",
+   "company": "Micron Technology Inc. Common Stock",
+   "marketCap": 803062373774.0
+  },
+  {
+   "ticker": "AMD",
+   "company": "Advanced Micro Devices Inc. Common Stock",
+   "marketCap": 674154352513.0
+  },
+  {
+   "ticker": "ASML",
+   "company": "ASML Holding N.V. New York Registry Shares",
+   "marketCap": 480669786728.0
+  },
+  {
+   "ticker": "COST",
+   "company": "Costco Wholesale Corporation Common Stock",
+   "marketCap": 472907641253.0
+  },
+  {
+   "ticker": "CSCO",
+   "company": "Cisco Systems Inc. Common Stock (DE)",
+   "marketCap": 457678809681.0
+  },
+  {
+   "ticker": "PLTR",
+   "company": "Palantir Technologies Inc. Class A Common Stock",
+   "marketCap": 435444383501.0
+  },
+  {
+   "ticker": "PANW",
+   "company": "Palo Alto Networks Inc. Common Stock",
+   "marketCap": 360377950000.0
+  },
+  {
+   "ticker": "INTC",
+   "company": "Intel Corporation Common Stock",
+   "marketCap": 283130050000.0
+  },
+  {
+   "ticker": "AMGN",
+   "company": "Amgen Inc. Common Stock",
+   "marketCap": 255137131603.0
+  },
+  {
+   "ticker": "TXN",
+   "company": "Texas Instruments Incorporated Common Stock",
+   "marketCap": 246407303413.0
+  },
+  {
+   "ticker": "NFLX",
+   "company": "Netflix Inc. Common Stock",
+   "marketCap": 246379554180.0
+  },
+  {
+   "ticker": "CRWD",
+   "company": "CrowdStrike Holdings Inc. Class A Common Stock",
+   "marketCap": 241901615409.0
+  },
+  {
+   "ticker": "AMAT",
+   "company": "Applied Materials Inc. Common Stock",
+   "marketCap": 235396873543.0
+  },
+  {
+   "ticker": "LIN",
+   "company": "Linde plc Ordinary Shares",
+   "marketCap": 233219150570.0
+  },
+  {
+   "ticker": "LRCX",
+   "company": "Lam Research Corporation Common Stock",
+   "marketCap": 222058882815.0
+  },
+  {
+   "ticker": "GILD",
+   "company": "Gilead Sciences Inc. Common Stock",
+   "marketCap": 210088554439.0
+  },
+  {
+   "ticker": "SHOP",
+   "company": "Shopify Inc. Class A Subordinate Voting Shares",
+   "marketCap": 188089518301.0
+  },
+  {
+   "ticker": "PEP",
+   "company": "PepsiCo Inc. Common Stock",
+   "marketCap": 184947462987.0
+  },
+  {
+   "ticker": "KLAC",
+   "company": "KLA Corporation Common Stock",
+   "marketCap": 177150772663.0
+  },
+  {
+   "ticker": "TMUS",
+   "company": "T-Mobile US Inc. Common Stock",
+   "marketCap": 171040742039.0
+  },
+  {
+   "ticker": "QCOM",
+   "company": "QUALCOMM Incorporated Common Stock",
+   "marketCap": 162570450000.0
+  },
+  {
+   "ticker": "ARM",
+   "company": "Arm Holdings plc American Depositary Shares",
+   "marketCap": 161800241619.0
+  },
+  {
+   "ticker": "ADI",
+   "company": "Analog Devices Inc. Common Stock",
+   "marketCap": 158264769059.0
+  },
+  {
+   "ticker": "APP",
+   "company": "Applovin Corporation Class A Common Stock",
+   "marketCap": 145244968170.0
+  },
+  {
+   "ticker": "ISRG",
+   "company": "Intuitive Surgical Inc. Common Stock",
+   "marketCap": 137142654152.0
+  },
+  {
+   "ticker": "VRTX",
+   "company": "Vertex Pharmaceuticals Incorporated Common Stock",
+   "marketCap": 132952620869.0
+  },
+  {
+   "ticker": "MRVL",
+   "company": "Marvell Technology Inc. Common Stock",
+   "marketCap": 127504731180.0
+  },
+  {
+   "ticker": "SNY",
+   "company": "Sanofi ADS",
+   "marketCap": 127369160177.0
+  },
+  {
+   "ticker": "FTNT",
+   "company": "Fortinet Inc. Common Stock",
+   "marketCap": 125902432702.0
+  },
+  {
+   "ticker": "ADP",
+   "company": "Automatic Data Processing Inc. Common Stock",
+   "marketCap": 124921622256.0
+  },
+  {
+   "ticker": "PDD",
+   "company": "PDD Holdings Inc. American Depositary Shares",
+   "marketCap": 124476020602.0
+  },
+  {
+   "ticker": "SBUX",
+   "company": "Starbucks Corporation Common Stock",
+   "marketCap": 118798420000.0
+  },
+  {
+   "ticker": "STX",
+   "company": "Seagate Technology Holdings PLC Ordinary Shares (Ireland)",
+   "marketCap": 115802101435.0
+  },
+  {
+   "ticker": "BKNG",
+   "company": "Booking Holdings Inc. Common Stock",
+   "marketCap": 112782295624.0
+  },
+  {
+   "ticker": "WDC",
+   "company": "Western Digital Corporation Common Stock",
+   "marketCap": 111020538353.0
+  },
+  {
+   "ticker": "SNDK",
+   "company": "Sandisk Corporation Common Stock",
+   "marketCap": 109427745615.0
+  },
+  {
+   "ticker": "MAR",
+   "company": "Marriott International Class A Common Stock",
+   "marketCap": 108458276972.0
+  },
+  {
+   "ticker": "ABNB",
+   "company": "Airbnb Inc. Class A Common Stock",
+   "marketCap": 108148892202.0
+  },
+  {
+   "ticker": "REGN",
+   "company": "Regeneron Pharmaceuticals Inc. Common Stock",
+   "marketCap": 107130602780.0
+  },
+  {
+   "ticker": "EQIX",
+   "company": "Equinix Inc. Common Stock REIT",
+   "marketCap": 96848190565.0
+  },
+  {
+   "ticker": "MRNA",
+   "company": "Moderna Inc. Common Stock",
+   "marketCap": 96522333586.0
+  },
+  {
+   "ticker": "CMCSA",
+   "company": "Comcast Corporation Class A Common Stock",
+   "marketCap": 93355956547.0
+  },
+  {
+   "ticker": "CSX",
+   "company": "CSX Corporation Common Stock",
+   "marketCap": 88833359740.0
+  },
+  {
+   "ticker": "CTAS",
+   "company": "Cintas Corporation Common Stock",
+   "marketCap": 87471672237.0
+  },
+  {
+   "ticker": "SNPS",
+   "company": "Synopsys Inc. Common Stock",
+   "marketCap": 84741724861.0
+  },
+  {
+   "ticker": "MNST",
+   "company": "Monster Beverage Corporation",
+   "marketCap": 83840235619.0
+  },
+  {
+   "ticker": "MDLZ",
+   "company": "Mondelez International Inc. Class A Common Stock",
+   "marketCap": 82747854835.0
+  },
+  {
+   "ticker": "CEG",
+   "company": "Constellation Energy Corporation Common Stock",
+   "marketCap": 81949394027.0
+  },
+  {
+   "ticker": "CDNS",
+   "company": "Cadence Design Systems Inc. Common Stock",
+   "marketCap": 81575620490.0
+  },
+  {
+   "ticker": "HLT",
+   "company": "Hilton Worldwide Holdings Inc. Common Stock",
+   "marketCap": 81345367144.0
+  },
+  {
+   "ticker": "ADBE",
+   "company": "Adobe Inc. Common Stock",
+   "marketCap": 79439612000.0
+  },
+  {
+   "ticker": "INTU",
+   "company": "Intuit Inc. Common Stock",
+   "marketCap": 73705067550.0
+  },
+  {
+   "ticker": "ORLY",
+   "company": "O'Reilly Automotive Inc. Common Stock",
+   "marketCap": 72946332266.0
+  },
+  {
+   "ticker": "DASH",
+   "company": "DoorDash Inc. Class A Common Stock",
+   "marketCap": 72520302899.0
+  },
+  {
+   "ticker": "HON",
+   "company": "Honeywell International Inc. Common Stock",
+   "marketCap": 72087987364.0
+  },
+  {
+   "ticker": "MELI",
+   "company": "MercadoLibre Inc. Common Stock",
+   "marketCap": 72025960537.0
+  },
+  {
+   "ticker": "ARGX",
+   "company": "argenx SE American Depositary Shares",
+   "marketCap": 71065420219.0
+  },
+  {
+   "ticker": "GM",
+   "company": "General Motors Company Common Stock",
+   "marketCap": 68917987859.0
+  },
+  {
+   "ticker": "NTES",
+   "company": "NetEase Inc. American Depositary Shares",
+   "marketCap": 68317994921.0
+  },
+  {
+   "ticker": "AEP",
+   "company": "American Electric Power Company Inc. Common Stock",
+   "marketCap": 67559381763.0
+  },
+  {
+   "ticker": "KMB",
+   "company": "Kimberly-Clark Corporation Common Stock",
+   "marketCap": 63681087334.0
+  },
+  {
+   "ticker": "NXPI",
+   "company": "NXP Semiconductors N.V. Common Stock",
+   "marketCap": 63320751645.0
+  },
+  {
+   "ticker": "DDOG",
+   "company": "Datadog Inc. Class A Common Stock",
+   "marketCap": 62973040699.0
+  },
+  {
+   "ticker": "MPWR",
+   "company": "Monolithic Power Systems Inc. Common Stock",
+   "marketCap": 62834154240.0
+  },
+  {
+   "ticker": "ROST",
+   "company": "Ross Stores Inc. Common Stock",
+   "marketCap": 60396144087.0
+  },
+  {
+   "ticker": "FAST",
+   "company": "Fastenal Company Common Stock",
+   "marketCap": 59304013915.0
+  },
+  {
+   "ticker": "PCAR",
+   "company": "PACCAR Inc. Common Stock",
+   "marketCap": 56209708924.0
+  },
+  {
+   "ticker": "IDXX",
+   "company": "IDEXX Laboratories Inc. Common Stock",
+   "marketCap": 55712131569.0
+  },
+  {
+   "ticker": "MDLN",
+   "company": "Medline Inc. Class A Common Stock",
+   "marketCap": 52323486645.0
+  },
+  {
+   "ticker": "CCEP",
+   "company": "Coca-Cola Europacific Partners plc Ordinary Shares",
+   "marketCap": 52298304549.0
+  },
+  {
+   "ticker": "HONA",
+   "company": "Honeywell Aerospace Inc. Common Stock",
+   "marketCap": 51860067733.0
+  },
+  {
+   "ticker": "FANG",
+   "company": "Diamondback Energy Inc. Common Stock",
+   "marketCap": 50403753693.0
+  },
+  {
+   "ticker": "ONC",
+   "company": "BeOne Medicines Ltd. American Depositary Shares",
+   "marketCap": 50235487283.0
+  },
+  {
+   "ticker": "LITE",
+   "company": "Lumentum Holdings Inc. Common Stock",
+   "marketCap": 50119913000.0
+  },
+  {
+   "ticker": "XEL",
+   "company": "Xcel Energy Inc. Common Stock",
+   "marketCap": 50005228871.0
+  },
+  {
+   "ticker": "ADSK",
+   "company": "Autodesk Inc. Common Stock",
+   "marketCap": 48012640000.0
+  },
+  {
+   "ticker": "KDP",
+   "company": "Keurig Dr Pepper Inc. Common Stock",
+   "marketCap": 47254057063.0
+  },
+  {
+   "ticker": "ROP",
+   "company": "Roper Technologies Inc. Common Stock",
+   "marketCap": 46801645253.0
+  },
+  {
+   "ticker": "BKR",
+   "company": "Baker Hughes Company Class A Common Stock",
+   "marketCap": 46386695474.0
+  },
+  {
+   "ticker": "TRI",
+   "company": "Thomson Reuters Corporation Common Shares",
+   "marketCap": 46102684881.0
+  },
+  {
+   "ticker": "EXC",
+   "company": "Exelon Corporation Common Stock",
+   "marketCap": 45990808726.0
+  },
+  {
+   "ticker": "PYPL",
+   "company": "PayPal Holdings Inc. Common Stock",
+   "marketCap": 45313240814.0
+  },
+  {
+   "ticker": "BIIB",
+   "company": "Biogen Inc. Common Stock",
+   "marketCap": 44555971617.0
+  },
+  {
+   "ticker": "EBAY",
+   "company": "eBay Inc. Common Stock",
+   "marketCap": 44514600000.0
+  },
+  {
+   "ticker": "ZS",
+   "company": "Zscaler Inc. Common Stock",
+   "marketCap": 43055884494.0
+  },
+  {
+   "ticker": "FER",
+   "company": "Ferrovial N.V. Ordinary Shares",
+   "marketCap": 42469591101.0
+  },
+  {
+   "ticker": "TTWO",
+   "company": "Take-Two Interactive Software Inc. Common Stock",
+   "marketCap": 42291526939.0
+  },
+  {
+   "ticker": "NTRA",
+   "company": "Natera Inc. Common Stock",
+   "marketCap": 41085580980.0
+  },
+  {
+   "ticker": "RPRX",
+   "company": "Royalty Pharma plc Class A Ordinary Shares",
+   "marketCap": 40473590180.0
+  },
+  {
+   "ticker": "PAYX",
+   "company": "Paychex Inc. Common Stock",
+   "marketCap": 40111879698.0
+  },
+  {
+   "ticker": "FOXA",
+   "company": "Fox Corporation Class A Common Stock",
+   "marketCap": 40099803125.0
+  },
+  {
+   "ticker": "WDAY",
+   "company": "Workday Inc. Class A Common Stock",
+   "marketCap": 39598440000.0
+  },
+  {
+   "ticker": "RVMD",
+   "company": "Revolution Medicines Inc. Common Stock",
+   "marketCap": 39129444154.0
+  },
+  {
+   "ticker": "INSM",
+   "company": "Insmed Incorporated Common Stock",
+   "marketCap": 37391179866.0
+  },
+  {
+   "ticker": "FOX",
+   "company": "Fox Corporation Class B Common Stock",
+   "marketCap": 35948813761.0
+  },
+  {
+   "ticker": "RKLB",
+   "company": "Rocket Lab Corporation Common Stock",
+   "marketCap": 35772383789.0
+  },
+  {
+   "ticker": "ESLT",
+   "company": "Elbit Systems Ltd. Ordinary Shares",
+   "marketCap": 35497478023.0
+  },
+  {
+   "ticker": "JD",
+   "company": "JD.com Inc. American Depositary Shares",
+   "marketCap": 35468160000.0
+  },
+  {
+   "ticker": "GEHC",
+   "company": "GE HealthCare Technologies Inc. Common Stock",
+   "marketCap": 35194408765.0
+  },
+  {
+   "ticker": "GMAB",
+   "company": "Genmab A/S ADS",
+   "marketCap": 35153218122.0
+  },
+  {
+   "ticker": "ODFL",
+   "company": "Old Dominion Freight Line Inc. Common Stock",
+   "marketCap": 34771291161.0
+  },
+  {
+   "ticker": "OKTA",
+   "company": "Okta Inc. Class A Common Stock",
+   "marketCap": 34342077990.0
+  },
+  {
+   "ticker": "NTAP",
+   "company": "NetApp Inc. Common Stock",
+   "marketCap": 33767439351.0
+  },
+  {
+   "ticker": "ERIC",
+   "company": "Ericsson American Depositary Shares",
+   "marketCap": 33713517350.0
+  },
+  {
+   "ticker": "UAL",
+   "company": "United Airlines Holdings Inc. Common Stock",
+   "marketCap": 33191209350.0
+  },
+  {
+   "ticker": "VOD",
+   "company": "Vodafone Group Plc American Depositary Shares",
+   "marketCap": 33005665000.0
+  },
+  {
+   "ticker": "TER",
+   "company": "Teradyne Inc. Common Stock",
+   "marketCap": 32951689946.0
+  },
+  {
+   "ticker": "TEAM",
+   "company": "Atlassian Corporation Class A Common Stock",
+   "marketCap": 32378218337.0
+  },
+  {
+   "ticker": "AXON",
+   "company": "Axon Enterprise Inc. Common Stock",
+   "marketCap": 31362994700.0
+  },
+  {
+   "ticker": "ROIV",
+   "company": "Roivant Sciences Ltd. Common Shares",
+   "marketCap": 31330037530.0
+  },
+  {
+   "ticker": "ALAB",
+   "company": "Astera Labs Inc. Common Stock",
+   "marketCap": 31312208736.0
+  },
+  {
+   "ticker": "MCHP",
+   "company": "Microchip Technology Incorporated Common Stock",
+   "marketCap": 31113264756.0
+  },
+  {
+   "ticker": "ILMN",
+   "company": "Illumina Inc. Common Stock",
+   "marketCap": 30478140000.0
+  },
+  {
+   "ticker": "STLD",
+   "company": "Steel Dynamics Inc.",
+   "marketCap": 30266725583.0
+  },
+  {
+   "ticker": "CPRT",
+   "company": "Copart Inc. (DE) Common Stock",
+   "marketCap": 29579250051.0
+  },
+  {
+   "ticker": "EXPE",
+   "company": "Expedia Group Inc. Common Stock",
+   "marketCap": 29438442454.0
+  },
+  {
+   "ticker": "RYAAY",
+   "company": "Ryanair Holdings plc American Depositary Shares",
+   "marketCap": 29274385682.0
+  },
+  {
+   "ticker": "VRSN",
+   "company": "VeriSign Inc. Common Stock",
+   "marketCap": 28869048000.0
+  },
+  {
+   "ticker": "BSP",
+   "company": "Bending Spoons S.p.A. Ordinary Shares",
+   "marketCap": 28748396419.0
+  },
+  {
+   "ticker": "DXCM",
+   "company": "DexCom Inc. Common Stock",
+   "marketCap": 28377835655.0
+  },
+  {
+   "ticker": "FWONK",
+   "company": "Liberty Media Corporation Series C Common Stock",
+   "marketCap": 28014332745.0
+  },
+  {
+   "ticker": "CTSH",
+   "company": "Cognizant Technology Solutions Corporation Class A Common Stock",
+   "marketCap": 28010926431.0
+  },
+  {
+   "ticker": "ECHO",
+   "company": "EchoStar  Corporation Common Stock",
+   "marketCap": 27392683512.0
+  },
+  {
+   "ticker": "CASY",
+   "company": "Casey's General Stores Inc. Common Stock",
+   "marketCap": 27346221656.0
+  },
+  {
+   "ticker": "FWONA",
+   "company": "Liberty Media Corporation Series A Common Stock",
+   "marketCap": 27241869497.0
+  },
+  {
+   "ticker": "MSTR",
+   "company": "Strategy Inc Common Stock Class A",
+   "marketCap": 27136283500.0
+  },
+  {
+   "ticker": "VRSK",
+   "company": "Verisk Analytics Inc. Common Stock",
+   "marketCap": 27097939863.0
+  },
+  {
+   "ticker": "DLTR",
+   "company": "Dollar Tree Inc. Common Stock",
+   "marketCap": 26883962014.0
+  },
+  {
+   "ticker": "TCOM",
+   "company": "Trip.com Group Limited American Depositary Shares",
+   "marketCap": 26825442457.0
+  },
+  {
+   "ticker": "ULTA",
+   "company": "Ulta Beauty Inc. Common Stock",
+   "marketCap": 26725451698.0
+  },
+  {
+   "ticker": "NBIS",
+   "company": "Nebius Group N.V. Class A Ordinary Shares",
+   "marketCap": 26422725955.0
+  },
+  {
+   "ticker": "FISV",
+   "company": "Fiserv Inc. Common Stock",
+   "marketCap": 25953287782.0
+  },
+  {
+   "ticker": "ZM",
+   "company": "Zoom Communications Inc. Class A Common Stock",
+   "marketCap": 25583597970.0
+  },
+  {
+   "ticker": "FLEX",
+   "company": "Flex Ltd. Ordinary Shares",
+   "marketCap": 24606089546.0
+  },
+  {
+   "ticker": "CRWV",
+   "company": "CoreWeave Inc. Class A Common Stock",
+   "marketCap": 24430603055.0
+  },
+  {
+   "ticker": "CBRS",
+   "company": "Cerebras Systems Inc. Class A Common Stock",
+   "marketCap": 24407257880.0
+  },
+  {
+   "ticker": "ON",
+   "company": "ON Semiconductor Corporation Common Stock",
+   "marketCap": 23995495902.0
+  },
+  {
+   "ticker": "INCY",
+   "company": "Incyte Corp. Common Stock",
+   "marketCap": 23732217044.0
+  },
+  {
+   "ticker": "ALNY",
+   "company": "Alnylam Pharmaceuticals Inc. Common Stock",
+   "marketCap": 23240848188.0
+  },
+  {
+   "ticker": "UTHR",
+   "company": "United Therapeutics Corporation Common Stock",
+   "marketCap": 23211281557.0
+  },
+  {
+   "ticker": "ARXS",
+   "company": "Arxis Inc. Class A Common Stock",
+   "marketCap": 22470760636.0
+  },
+  {
+   "ticker": "BNTX",
+   "company": "BioNTech SE American Depositary Share",
+   "marketCap": 22432549884.0
+  },
+  {
+   "ticker": "RGLD",
+   "company": "Royal Gold Inc. Common Stock",
+   "marketCap": 22126962462.0
+  },
+  {
+   "ticker": "VTRS",
+   "company": "Viatris Inc. Common Stock",
+   "marketCap": 22115111722.0
+  },
+  {
+   "ticker": "FFIV",
+   "company": "F5 Inc. Common Stock",
+   "marketCap": 22042237883.0
+  },
+  {
+   "ticker": "CDW",
+   "company": "CDW Corporation Common Stock",
+   "marketCap": 21407295081.0
+  },
+  {
+   "ticker": "PTC",
+   "company": "PTC Inc. Common Stock",
+   "marketCap": 21390839593.0
+  },
+  {
+   "ticker": "SYM",
+   "company": "Symbotic Inc. Class A Common Stock",
+   "marketCap": 21260513899.0
+  },
+  {
+   "ticker": "GH",
+   "company": "Guardant Health Inc. Common Stock",
+   "marketCap": 21180372246.0
+  },
+  {
+   "ticker": "BIDU",
+   "company": "Baidu Inc. ADS",
+   "marketCap": 20945953688.0
+  },
+  {
+   "ticker": "MDB",
+   "company": "MongoDB Inc. Class A Common Stock",
+   "marketCap": 20934743309.0
+  },
+  {
+   "ticker": "JBHT",
+   "company": "J.B. Hunt Transport Services Inc. Common Stock",
+   "marketCap": 20832519993.0
+  },
+  {
+   "ticker": "ENTG",
+   "company": "Entegris Inc. Common Stock",
+   "marketCap": 20554656000.0
+  },
+  {
+   "ticker": "WWD",
+   "company": "Woodward Inc. Common Stock",
+   "marketCap": 20525035319.0
+  },
+  {
+   "ticker": "GFS",
+   "company": "GlobalFoundries Inc. Ordinary Shares",
+   "marketCap": 20256870742.0
+  },
+  {
+   "ticker": "CHTR",
+   "company": "Charter Communications Inc. Class A Common Stock New",
+   "marketCap": 19988285330.0
+  },
+  {
+   "ticker": "SMMT",
+   "company": "Summit Therapeutics Inc. Common Stock",
+   "marketCap": 19810152249.0
+  },
+  {
+   "ticker": "EVRG",
+   "company": "Evergy Inc. Common Stock",
+   "marketCap": 19592195692.0
+  },
+  {
+   "ticker": "EXE",
+   "company": "Expand Energy Corporation Common Stock",
+   "marketCap": 19545920361.0
+  },
+  {
+   "ticker": "LSCC",
+   "company": "Lattice Semiconductor Corporation Common Stock",
+   "marketCap": 19457896786.0
+  },
+  {
+   "ticker": "GEN",
+   "company": "Gen Digital Inc. Common Stock",
+   "marketCap": 18881011246.0
+  },
+  {
+   "ticker": "SBAC",
+   "company": "SBA Communications Corporation Class A Common Stock",
+   "marketCap": 18805392259.0
+  },
+  {
+   "ticker": "LNT",
+   "company": "Alliant Energy Corporation Common Stock",
+   "marketCap": 18583262366.0
+  },
+  {
+   "ticker": "FTAI",
+   "company": "FTAI Aviation Ltd. Common Stock",
+   "marketCap": 18161657674.0
+  },
+  {
+   "ticker": "SSNC",
+   "company": "SS&C Technologies Holdings Inc. Common Stock",
+   "marketCap": 18029167950.0
+  },
+  {
+   "ticker": "TSCO",
+   "company": "Tractor Supply Company Common Stock",
+   "marketCap": 17947835411.0
+  },
+  {
+   "ticker": "SWKS",
+   "company": "Skyworks Solutions Inc. Common Stock",
+   "marketCap": 17710386894.0
+  },
+  {
+   "ticker": "NDSN",
+   "company": "Nordson Corporation Common Stock",
+   "marketCap": 17678978768.0
+  },
+  {
+   "ticker": "WMG",
+   "company": "Warner Music Group Corp. Class A Common Stock",
+   "marketCap": 17582102214.0
+  },
+  {
+   "ticker": "ASND",
+   "company": "Ascendis Pharma A/S Ordinary Share",
+   "marketCap": 17513310399.0
+  },
+  {
+   "ticker": "CHKP",
+   "company": "Check Point Software Technologies Ltd. Ordinary Shares",
+   "marketCap": 17471460490.0
+  },
+  {
+   "ticker": "BBIO",
+   "company": "BridgeBio Pharma Inc. Common Stock",
+   "marketCap": 17335321590.0
+  },
+  {
+   "ticker": "HST",
+   "company": "Host Hotels & Resorts Inc. Common Stock",
+   "marketCap": 17313893712.0
+  },
+  {
+   "ticker": "MEDP",
+   "company": "Medpace Holdings Inc. Common Stock",
+   "marketCap": 17018253479.0
+  },
+  {
+   "ticker": "NBIX",
+   "company": "Neurocrine Biosciences Inc. Common Stock",
+   "marketCap": 16736502620.0
+  },
+  {
+   "ticker": "EXEL",
+   "company": "Exelixis Inc. Common Stock",
+   "marketCap": 16709866090.0
+  },
+  {
+   "ticker": "MTSI",
+   "company": "MACOM Technology Solutions Holdings Inc. Common Stock",
+   "marketCap": 16687472974.0
+  },
+  {
+   "ticker": "HTHT",
+   "company": "H World Group Limited American Depositary Shares",
+   "marketCap": 16489427175.0
+  },
+  {
+   "ticker": "HAS",
+   "company": "Hasbro Inc. Common Stock",
+   "marketCap": 16414273445.0
+  },
+  {
+   "ticker": "CRDO",
+   "company": "Credo Technology Group Holding Ltd Ordinary Shares",
+   "marketCap": 16403728224.0
+  },
+  {
+   "ticker": "CHRW",
+   "company": "C.H. Robinson Worldwide Inc. Common Stock",
+   "marketCap": 16229246363.0
+  },
+  {
+   "ticker": "RIVN",
+   "company": "Rivian Automotive Inc. Class A Common Stock",
+   "marketCap": 16077589148.0
+  },
+  {
+   "ticker": "JAZZ",
+   "company": "Jazz Pharmaceuticals plc Common Stock (Ireland)",
+   "marketCap": 15898344399.0
+  },
+  {
+   "ticker": "NWS",
+   "company": "News Corporation Class B Common Stock",
+   "marketCap": 15889640464.0
+  },
+  {
+   "ticker": "LAMR",
+   "company": "Lamar Advertising Company Class A Common Stock",
+   "marketCap": 15806933202.0
+  },
+  {
+   "ticker": "KYMR",
+   "company": "Kymera Therapeutics Inc. Common Stock",
+   "marketCap": 15704634197.0
+  },
+  {
+   "ticker": "TLN",
+   "company": "Talen Energy Corporation Common Stock",
+   "marketCap": 15571856324.0
+  },
+  {
+   "ticker": "AKAM",
+   "company": "Akamai Technologies Inc. Common Stock",
+   "marketCap": 15569539441.0
+  },
+  {
+   "ticker": "DOCU",
+   "company": "DocuSign Inc. Common Stock",
+   "marketCap": 15427609765.0
+  },
+  {
+   "ticker": "ICLR",
+   "company": "ICON plc Ordinary Shares",
+   "marketCap": 15259867873.0
+  },
+  {
+   "ticker": "FSLR",
+   "company": "First Solar Inc. Common Stock",
+   "marketCap": 15123135351.0
+  },
+  {
+   "ticker": "VNOM",
+   "company": "Viper Energy Inc. Class A Common Stock",
+   "marketCap": 15016651118.0
+  },
+  {
+   "ticker": "SMCI",
+   "company": "Super Micro Computer Inc. Common Stock",
+   "marketCap": 14740323926.0
+  },
+  {
+   "ticker": "APA",
+   "company": "APA Corporation Common Stock",
+   "marketCap": 14628889138.0
+  },
+  {
+   "ticker": "MANH",
+   "company": "Manhattan Associates Inc. Common Stock",
+   "marketCap": 14433605981.0
+  },
+  {
+   "ticker": "ZBRA",
+   "company": "Zebra Technologies Corporation Class A Common Stock",
+   "marketCap": 14402168680.0
+  },
+  {
+   "ticker": "NTSK",
+   "company": "Netskope Inc. Class A Common Stock",
+   "marketCap": 14346969877.0
+  },
+  {
+   "ticker": "WSE",
+   "company": "Wise Group plc Class A Ordinary Shares",
+   "marketCap": 14327839027.0
+  },
+  {
+   "ticker": "NWSA",
+   "company": "News Corporation Class A Common Stock",
+   "marketCap": 14159936532.0
+  },
+  {
+   "ticker": "COKE",
+   "company": "Coca-Cola Consolidated Inc. Common Stock",
+   "marketCap": 13778808858.0
+  },
+  {
+   "ticker": "QNT",
+   "company": "Quantinuum Inc. Class A Common Stock",
+   "marketCap": 13746039429.0
+  },
+  {
+   "ticker": "TSEM",
+   "company": "Tower Semiconductor Ltd. Ordinary Shares",
+   "marketCap": 13725354330.0
+  },
+  {
+   "ticker": "LECO",
+   "company": "Lincoln Electric Holdings Inc. Common Shares",
+   "marketCap": 13665969053.0
+  },
+  {
+   "ticker": "REG",
+   "company": "Regency Centers Corporation Common Stock",
+   "marketCap": 13640987060.0
+  },
+  {
+   "ticker": "BTSG",
+   "company": "BrightSpring Health Services Inc. Common Stock",
+   "marketCap": 13534933308.0
+  },
+  {
+   "ticker": "TIGO",
+   "company": "Millicom International Cellular S.A. Common Stock",
+   "marketCap": 13450177752.0
+  },
+  {
+   "ticker": "LOGI",
+   "company": "Logitech International S.A. Ordinary Shares",
+   "marketCap": 13423125190.0
+  },
+  {
+   "ticker": "SAIL",
+   "company": "SailPoint Inc. Common Stock",
+   "marketCap": 13350768538.0
+  },
+  {
+   "ticker": "CART",
+   "company": "Maplebear Inc. Common Stock",
+   "marketCap": 13331739271.0
+  },
+  {
+   "ticker": "FROG",
+   "company": "JFrog Ltd. Ordinary Shares",
+   "marketCap": 13297845463.0
+  },
+  {
+   "ticker": "MKSI",
+   "company": "MKS Inc. Common Stock",
+   "marketCap": 12964873672.0
+  },
+  {
+   "ticker": "BMRN",
+   "company": "BioMarin Pharmaceutical Inc. Common Stock",
+   "marketCap": 12907817074.0
+  },
+  {
+   "ticker": "NTNX",
+   "company": "Nutanix Inc. Class A Common Stock",
+   "marketCap": 12610043654.0
+  },
+  {
+   "ticker": "BSY",
+   "company": "Bentley Systems Incorporated Class B Common Stock",
+   "marketCap": 12312260058.0
+  },
+  {
+   "ticker": "SITM",
+   "company": "SiTime Corporation Common Stock",
+   "marketCap": 12306550474.0
+  },
+  {
+   "ticker": "TXRH",
+   "company": "Texas Roadhouse Inc. Common Stock",
+   "marketCap": 12294914006.0
+  },
+  {
+   "ticker": "TRMB",
+   "company": "Trimble Inc. Common Stock",
+   "marketCap": 12194581438.0
+  },
+  {
+   "ticker": "DPZ",
+   "company": "Domino's Pizza Inc Common Stock",
+   "marketCap": 12043246102.0
+  },
+  {
+   "ticker": "COO",
+   "company": "The Cooper Companies Inc. Common Stock",
+   "marketCap": 11509149169.0
+  },
+  {
+   "ticker": "HALO",
+   "company": "Halozyme Therapeutics Inc. Common Stock",
+   "marketCap": 11499048600.0
+  },
+  {
+   "ticker": "JKHY",
+   "company": "Jack Henry & Associates Inc. Common Stock",
+   "marketCap": 11272662009.0
+  },
+  {
+   "ticker": "ENSG",
+   "company": "The Ensign Group Inc. Common Stock",
+   "marketCap": 11237579085.0
+  },
+  {
+   "ticker": "GSAT",
+   "company": "Globalstar Inc. Common Stock",
+   "marketCap": 11180965907.0
+  },
+  {
+   "ticker": "GRAB",
+   "company": "Grab Holdings Limited Class A Ordinary Shares",
+   "marketCap": 11132808041.0
+  },
+  {
+   "ticker": "RGEN",
+   "company": "Repligen Corporation Common Stock",
+   "marketCap": 11007348065.0
+  },
+  {
+   "ticker": "SIRI",
+   "company": "SiriusXM Holdings Inc. Common Stock",
+   "marketCap": 10855061426.0
+  },
+  {
+   "ticker": "MDGL",
+   "company": "Madrigal Pharmaceuticals Inc. Common Stock",
+   "marketCap": 10749479353.0
+  },
+  {
+   "ticker": "TEM",
+   "company": "Tempus AI Inc. Class A Common Stock",
+   "marketCap": 10733965895.0
+  },
+  {
+   "ticker": "GLPI",
+   "company": "Gaming and Leisure Properties Inc. Common Stock",
+   "marketCap": 10609971329.0
+  },
+  {
+   "ticker": "SOLS",
+   "company": "Solstice Advanced Materials Inc. Common Stock",
+   "marketCap": 10603884108.0
+  },
+  {
+   "ticker": "LLYVK",
+   "company": "Liberty Live Holdings Inc. Series C Liberty Live Group Common Stock",
+   "marketCap": 10434342621.0
+  },
+  {
+   "ticker": "KRYS",
+   "company": "Krystal Biotech Inc. Common Stock",
+   "marketCap": 10417943416.0
+  },
+  {
+   "ticker": "LI",
+   "company": "Li Auto Inc. American Depositary Shares",
+   "marketCap": 10378654903.0
+  },
+  {
+   "ticker": "NXT",
+   "company": "Nextpower Inc. Common Stock",
+   "marketCap": 10276027386.0
+  },
+  {
+   "ticker": "PRAX",
+   "company": "Praxis Precision Medicines Inc. Common Stock",
+   "marketCap": 10269680088.0
+  },
+  {
+   "ticker": "FIVE",
+   "company": "Five Below Inc. Common Stock",
+   "marketCap": 10254323029.0
+  },
+  {
+   "ticker": "ENLT",
+   "company": "Enlight Renewable Energy Ltd. Ordinary Shares",
+   "marketCap": 10252380311.0
+  },
+  {
+   "ticker": "LLYVA",
+   "company": "Liberty Live Holdings Inc. Series A Liberty Live Group Common Stock",
+   "marketCap": 10246651421.0
+  },
+  {
+   "ticker": "ALGN",
+   "company": "Align Technology Inc. Common Stock",
+   "marketCap": 10217803203.0
+  },
+  {
+   "ticker": "TGTX",
+   "company": "TG Therapeutics Inc. Common Stock",
+   "marketCap": 10197943888.0
+  },
+  {
+   "ticker": "AGNC",
+   "company": "AGNC Investment Corp. Common Stock",
+   "marketCap": 10088540685.0
+  },
+  {
+   "ticker": "ASTS",
+   "company": "AST SpaceMobile Inc. Class A Common Stock",
+   "marketCap": 9960681413.0
+  },
+  {
+   "ticker": "DRS",
+   "company": "Leonardo DRS Inc. Common Stock",
+   "marketCap": 9731669603.0
+  },
+  {
+   "ticker": "INIO",
+   "company": "INNIO N.V. Ordinary Shares",
+   "marketCap": 9687000000.0
+  },
+  {
+   "ticker": "LULU",
+   "company": "lululemon athletica inc. Common Stock",
+   "marketCap": 9678772052.0
+  },
+  {
+   "ticker": "MTCH",
+   "company": "Match Group Inc. Common Stock",
+   "marketCap": 9598330439.0
+  },
+  {
+   "ticker": "PCTY",
+   "company": "Paylocity Holding Corporation Common Stock",
+   "marketCap": 9483304258.0
+  },
+  {
+   "ticker": "VSAT",
+   "company": "ViaSat Inc. Common Stock",
+   "marketCap": 9428702081.0
+  },
+  {
+   "ticker": "SYRE",
+   "company": "Spyre Therapeutics Inc. Common Stock",
+   "marketCap": 9387228992.0
+  },
+  {
+   "ticker": "HSIC",
+   "company": "Henry Schein Inc. Common Stock",
+   "marketCap": 9385827601.0
+  },
+  {
+   "ticker": "TTEK",
+   "company": "Tetra Tech Inc. Common Stock",
+   "marketCap": 9333520780.0
+  },
+  {
+   "ticker": "LFUS",
+   "company": "Littelfuse Inc. Common Stock",
+   "marketCap": 9321323501.0
+  },
+  {
+   "ticker": "SMTC",
+   "company": "Semtech Corporation Common Stock",
+   "marketCap": 9316124609.0
+  },
+  {
+   "ticker": "PODD",
+   "company": "Insulet Corporation Common Stock",
+   "marketCap": 9291557499.0
+  },
+  {
+   "ticker": "NVMI",
+   "company": "Nova Ltd. Ordinary Shares",
+   "marketCap": 9283806121.0
+  },
+  {
+   "ticker": "CAE",
+   "company": "CAE Inc. Common Shares",
+   "marketCap": 9282861934.0
+  },
+  {
+   "ticker": "PTGX",
+   "company": "Protagonist Therapeutics Inc. Common Stock",
+   "marketCap": 9253996763.0
+  },
+  {
+   "ticker": "PAYP",
+   "company": "PayPay Corporation American Depository Shares",
+   "marketCap": 8951832245.0
+  },
+  {
+   "ticker": "CELH",
+   "company": "Celsius Holdings Inc. Common Stock",
+   "marketCap": 8724370679.0
+  },
+  {
+   "ticker": "WYNN",
+   "company": "Wynn Resorts Limited Common stock",
+   "marketCap": 8554855390.0
+  },
+  {
+   "ticker": "RYTM",
+   "company": "Rhythm Pharmaceuticals Inc. Common Stock",
+   "marketCap": 8550580637.0
+  },
+  {
+   "ticker": "ALKS",
+   "company": "Alkermes plc Ordinary Shares",
+   "marketCap": 8501322689.0
+  },
+  {
+   "ticker": "SAIA",
+   "company": "Saia Inc. Common Stock",
+   "marketCap": 8408317660.0
+  },
+  {
+   "ticker": "STRL",
+   "company": "Sterling Infrastructure Inc. Common Stock",
+   "marketCap": 8383927320.0
+  },
+  {
+   "ticker": "GTLB",
+   "company": "GitLab Inc. Class A Common Stock",
+   "marketCap": 8369057954.0
+  },
+  {
+   "ticker": "AEIS",
+   "company": "Advanced Energy Industries Inc. Common Stock",
+   "marketCap": 8348601004.0
+  },
+  {
+   "ticker": "BRKR",
+   "company": "Bruker Corporation Common Stock",
+   "marketCap": 8346278340.0
+  },
+  {
+   "ticker": "RMBS",
+   "company": "Rambus Inc. Common Stock",
+   "marketCap": 8342777232.0
+  },
+  {
+   "ticker": "DBX",
+   "company": "Dropbox Inc. Class A Common Stock",
+   "marketCap": 8285021790.0
+  },
+  {
+   "ticker": "SANM",
+   "company": "Sanmina Corporation Common Stock",
+   "marketCap": 8266826787.0
+  },
+  {
+   "ticker": "DKNG",
+   "company": "DraftKings Inc. Class A Common Stock",
+   "marketCap": 8231768807.0
+  },
+  {
+   "ticker": "NAVN",
+   "company": "Navan Inc. Class A Common Stock",
+   "marketCap": 8197722320.0
+  },
+  {
+   "ticker": "HQY",
+   "company": "HealthEquity Inc. Common Stock",
+   "marketCap": 8133508990.0
+  },
+  {
+   "ticker": "QLYS",
+   "company": "Qualys Inc. Common Stock",
+   "marketCap": 7965630543.0
+  },
+  {
+   "ticker": "KNSA",
+   "company": "Kiniksa Pharmaceuticals International plc Class A Ordinary Shares",
+   "marketCap": 7941635083.0
+  },
+  {
+   "ticker": "AAL",
+   "company": "American Airlines Group Inc. Common Stock",
+   "marketCap": 7828836798.0
+  },
+  {
+   "ticker": "CGNX",
+   "company": "Cognex Corporation Common Stock",
+   "marketCap": 7799271739.0
+  },
+  {
+   "ticker": "AXSM",
+   "company": "Axsome Therapeutics Inc. Common Stock",
+   "marketCap": 7771647784.0
+  },
+  {
+   "ticker": "TXG",
+   "company": "10x Genomics Inc. Class A Common Stock",
+   "marketCap": 7692250907.0
+  },
+  {
+   "ticker": "POOL",
+   "company": "Pool Corporation Common Stock",
+   "marketCap": 7680251500.0
+  },
+  {
+   "ticker": "KOD",
+   "company": "Kodiak Sciences Inc Common Stock",
+   "marketCap": 7644086190.0
+  },
+  {
+   "ticker": "DSGX",
+   "company": "Descartes Systems Group Inc. (The) Common Stock",
+   "marketCap": 7561019240.0
+  },
+  {
+   "ticker": "CORT",
+   "company": "Corcept Therapeutics Incorporated Common Stock",
+   "marketCap": 7555952245.0
+  },
+  {
+   "ticker": "SLAB",
+   "company": "Silicon Laboratories Inc. Common Stock",
+   "marketCap": 7516463888.0
+  },
+  {
+   "ticker": "VIAV",
+   "company": "Viavi Solutions Inc. Common Stock",
+   "marketCap": 7460219716.0
+  },
+  {
+   "ticker": "DUOL",
+   "company": "Duolingo Inc. Class A Common Stock",
+   "marketCap": 7434821993.0
+  },
+  {
+   "ticker": "PCVX",
+   "company": "Vaxcyte Inc. Common Stock",
+   "marketCap": 7432184108.0
+  },
+  {
+   "ticker": "AMKR",
+   "company": "Amkor Technology Inc. Common Stock",
+   "marketCap": 7429349466.0
+  },
+  {
+   "ticker": "FCFS",
+   "company": "FirstCash Holdings Inc. Common Stock",
+   "marketCap": 7420853713.0
+  },
+  {
+   "ticker": "AMRX",
+   "company": "Amneal Pharmaceuticals Inc. Class A Common Stock",
+   "marketCap": 7354992646.0
+  },
+  {
+   "ticker": "APPF",
+   "company": "AppFolio Inc. Class A Common Stock",
+   "marketCap": 7314881147.0
+  },
+  {
+   "ticker": "CYTK",
+   "company": "Cytokinetics Incorporated Common Stock",
+   "marketCap": 7288351324.0
+  },
+  {
+   "ticker": "SFD",
+   "company": "Smithfield Foods Inc. Common Stock",
+   "marketCap": 7273501256.0
+  },
+  {
+   "ticker": "TTAN",
+   "company": "ServiceTitan Inc. Class A Common Stock",
+   "marketCap": 7255504403.0
+  },
+  {
+   "ticker": "CGON",
+   "company": "CG Oncology Inc. Common stock",
+   "marketCap": 7167843009.0
+  },
+  {
+   "ticker": "IESC",
+   "company": "IES Holdings Inc. Common Stock",
+   "marketCap": 7105920195.0
+  },
+  {
+   "ticker": "AVAV",
+   "company": "AeroVironment Inc. Common Stock",
+   "marketCap": 7099652069.0
+  },
+  {
+   "ticker": "CROX",
+   "company": "Crocs Inc. Common Stock",
+   "marketCap": 7030224746.0
+  },
+  {
+   "ticker": "MIRM",
+   "company": "Mirum Pharmaceuticals Inc. Common Stock",
+   "marketCap": 7027612037.0
+  },
+  {
+   "ticker": "IMVT",
+   "company": "Immunovant Inc. Common Stock",
+   "marketCap": 6970000489.0
+  },
+  {
+   "ticker": "BZ",
+   "company": "KANZHUN LIMITED American Depository Shares",
+   "marketCap": 6959343909.0
+  },
+  {
+   "ticker": "SAIC",
+   "company": "Science Applications International Corporation Common Stock",
+   "marketCap": 6910035316.0
+  },
+  {
+   "ticker": "CVLT",
+   "company": "Commvault Systems Inc. Common Stock",
+   "marketCap": 6903999731.0
+  },
+  {
+   "ticker": "TTD",
+   "company": "The Trade Desk Inc. Class A Common Stock",
+   "marketCap": 6882882075.0
+  },
+  {
+   "ticker": "TWST",
+   "company": "Twist Bioscience Corporation Common Stock",
+   "marketCap": 6864230711.0
+  },
+  {
+   "ticker": "PPC",
+   "company": "Pilgrim's Pride Corporation Common Stock",
+   "marketCap": 6845720288.0
+  },
+  {
+   "ticker": "LINE",
+   "company": "Lineage Inc. Common Stock",
+   "marketCap": 6827957652.0
+  },
+  {
+   "ticker": "AAON",
+   "company": "AAON Inc. Common Stock",
+   "marketCap": 6816353143.0
+  },
+  {
+   "ticker": "VFS",
+   "company": "VinFast Auto Ltd. Ordinary Shares",
+   "marketCap": 6761259069.0
+  },
+  {
+   "ticker": "AUR",
+   "company": "Aurora Innovation Inc. Class A Common Stock",
+   "marketCap": 6758398082.0
+  },
+  {
+   "ticker": "EXLS",
+   "company": "ExlService Holdings Inc. Common Stock",
+   "marketCap": 6728193177.0
+  },
+  {
+   "ticker": "LNTH",
+   "company": "Lantheus Holdings Inc. Common Stock",
+   "marketCap": 6674868211.0
+  },
+  {
+   "ticker": "IDCC",
+   "company": "InterDigital Inc. Common Stock",
+   "marketCap": 6671506106.0
+  },
+  {
+   "ticker": "ARWR",
+   "company": "Arrowhead Pharmaceuticals Inc. Common Stock",
+   "marketCap": 6659846668.0
+  },
+  {
+   "ticker": "CHRD",
+   "company": "Chord Energy Corporation Common Stock",
+   "marketCap": 6589397613.0
+  },
+  {
+   "ticker": "CPB",
+   "company": "The Campbell's Company Common Stock",
+   "marketCap": 6561163246.0
+  },
+  {
+   "ticker": "NXST",
+   "company": "Nexstar Media Group Inc. Common Stock",
+   "marketCap": 6554399814.0
+  },
+  {
+   "ticker": "ERAS",
+   "company": "Erasca Inc. Common Stock",
+   "marketCap": 6545337158.0
+  },
+  {
+   "ticker": "ZG",
+   "company": "Zillow Group Inc. Class A Common Stock",
+   "marketCap": 6499505248.0
+  },
+  {
+   "ticker": "CHDN",
+   "company": "Churchill Downs Incorporated Common Stock",
+   "marketCap": 6461366717.0
+  },
+  {
+   "ticker": "RUSHB",
+   "company": "Rush Enterprises Inc. Class B",
+   "marketCap": 6459675999.0
+  },
+  {
+   "ticker": "ORKA",
+   "company": "Oruka Therapeutics Inc. Common Stock",
+   "marketCap": 6418029832.0
+  },
+  {
+   "ticker": "Z",
+   "company": "Zillow Group Inc. Class C Capital Stock",
+   "marketCap": 6413807400.0
+  },
+  {
+   "ticker": "TTMI",
+   "company": "TTM Technologies Inc. Common Stock",
+   "marketCap": 6296187320.0
+  },
+  {
+   "ticker": "ABVX",
+   "company": "Abivax SA American Depositary Shares",
+   "marketCap": 6278783232.0
+  },
+  {
+   "ticker": "FTDR",
+   "company": "Frontdoor Inc. Common Stock",
+   "marketCap": 6275158637.0
+  },
+  {
+   "ticker": "CWST",
+   "company": "Casella Waste Systems Inc. Class A Common Stock",
+   "marketCap": 6206576825.0
+  },
+  {
+   "ticker": "KTOS",
+   "company": "Kratos Defense & Security Solutions Inc. Common Stock",
+   "marketCap": 6199846618.0
+  },
+  {
+   "ticker": "AVT",
+   "company": "Avnet Inc. Common Stock",
+   "marketCap": 6073869714.0
+  },
+  {
+   "ticker": "SUPN",
+   "company": "Supernus Inc. Common Stock",
+   "marketCap": 6061389180.0
+  },
+  {
+   "ticker": "CZR",
+   "company": "Caesars Entertainment Inc. Common Stock",
+   "marketCap": 6000081260.0
+  },
+  {
+   "ticker": "GLBE",
+   "company": "Global-E Online Ltd. Ordinary Shares",
+   "marketCap": 5976322992.0
+  },
+  {
+   "ticker": "URBN",
+   "company": "Urban Outfitters Inc. Common Stock",
+   "marketCap": 5944816561.0
+  },
+  {
+   "ticker": "SRRK",
+   "company": "Scholar Rock Holding Corporation Common Stock",
+   "marketCap": 5924537452.0
+  },
+  {
+   "ticker": "PI",
+   "company": "Impinj Inc. Common Stock",
+   "marketCap": 5864246177.0
+  },
+  {
+   "ticker": "XMTR",
+   "company": "Xometry Inc. Class A Common Stock",
+   "marketCap": 5788575301.0
+  },
+  {
+   "ticker": "LGND",
+   "company": "Ligand Pharmaceuticals Incorporated Common Stock",
+   "marketCap": 5758459610.0
+  },
+  {
+   "ticker": "LYFT",
+   "company": "Lyft Inc. Class A Common Stock",
+   "marketCap": 5747802282.0
+  },
+  {
+   "ticker": "LQDA",
+   "company": "Liquidia Corporation Common Stock",
+   "marketCap": 5744285678.0
+  },
+  {
+   "ticker": "VRNS",
+   "company": "Varonis Systems Inc. Common Stock",
+   "marketCap": 5725726887.0
+  },
+  {
+   "ticker": "WFRD",
+   "company": "Weatherford International Corp Common Stock",
+   "marketCap": 5717905408.0
+  },
+  {
+   "ticker": "SBRA",
+   "company": "Sabra Health Care REIT Inc. Common Stock",
+   "marketCap": 5710759850.0
+  },
+  {
+   "ticker": "FORM",
+   "company": "FormFactor Inc. FormFactor Inc. Common Stock",
+   "marketCap": 5696315178.0
+  },
+  {
+   "ticker": "AUGO",
+   "company": "Aura Minerals Inc. Common Shares",
+   "marketCap": 5686196904.0
+  },
+  {
+   "ticker": "VICR",
+   "company": "Vicor Corporation Common Stock",
+   "marketCap": 5670739968.0
+  },
+  {
+   "ticker": "OLLI",
+   "company": "Ollie's Bargain Outlet Holdings Inc. Common Stock",
+   "marketCap": 5582561701.0
+  },
+  {
+   "ticker": "TENB",
+   "company": "Tenable Holdings Inc. Common Stock",
+   "marketCap": 5567121077.0
+  },
+  {
+   "ticker": "MRCY",
+   "company": "Mercury Systems Inc Common Stock",
+   "marketCap": 5553058530.0
+  },
+  {
+   "ticker": "ATAT",
+   "company": "Atour Lifestyle Holdings Limited American Depositary Shares",
+   "marketCap": 5547841533.0
+  },
+  {
+   "ticker": "MIDD",
+   "company": "Middleby Corporation (The) Common Stock",
+   "marketCap": 5494960745.0
+  },
+  {
+   "ticker": "OCTV",
+   "company": "Octave Intelligence plc Class B Ordinary Shares",
+   "marketCap": 5476130875.0
+  },
+  {
+   "ticker": "LFST",
+   "company": "LifeStance Health Group Inc. Common Stock",
+   "marketCap": 5452031014.0
+  },
+  {
+   "ticker": "MMED",
+   "company": "MiniMed Group Inc. Common Stock",
+   "marketCap": 5441180708.0
+  },
+  {
+   "ticker": "ALGM",
+   "company": "Allegro MicroSystems Inc. Common Stock",
+   "marketCap": 5415476542.0
+  },
+  {
+   "ticker": "MWH",
+   "company": "SOLV Energy Inc. Class A Common Stock",
+   "marketCap": 5392066582.0
+  },
+  {
+   "ticker": "POWL",
+   "company": "Powell Industries Inc. Common Stock",
+   "marketCap": 5370333220.0
+  },
+  {
+   "ticker": "LIVN",
+   "company": "LivaNova PLC Ordinary Shares",
+   "marketCap": 5366006065.0
+  },
+  {
+   "ticker": "RDNT",
+   "company": "RadNet Inc. Common Stock",
+   "marketCap": 5358268154.0
+  },
+  {
+   "ticker": "PSMT",
+   "company": "PriceSmart Inc. Common Stock",
+   "marketCap": 5341614085.0
+  },
+  {
+   "ticker": "BRZE",
+   "company": "Braze Inc. Class A Common Stock",
+   "marketCap": 5339032220.0
+  },
+  {
+   "ticker": "DNTH",
+   "company": "Dianthus Therapeutics Inc. Common Stock",
+   "marketCap": 5313667504.0
+  },
+  {
+   "ticker": "RUSHA",
+   "company": "Rush Enterprises Inc. Common Stock Cl A",
+   "marketCap": 5274743705.0
+  },
+  {
+   "ticker": "TVTX",
+   "company": "Travere Therapeutics Inc. Common Stock",
+   "marketCap": 5247891114.0
+  },
+  {
+   "ticker": "WAY",
+   "company": "Waystar Holding Corp. Common Stock",
+   "marketCap": 5229205264.0
+  },
+  {
+   "ticker": "RELY",
+   "company": "Remitly Global Inc. Common Stock",
+   "marketCap": 5200505451.0
+  },
+  {
+   "ticker": "BLTE",
+   "company": "Belite Bio Inc American Depositary Shares",
+   "marketCap": 5182622211.0
+  },
+  {
+   "ticker": "MMSI",
+   "company": "Merit Medical Systems Inc. Common Stock",
+   "marketCap": 5156887837.0
+  },
+  {
+   "ticker": "VSNT",
+   "company": "Versant Media Group Inc. Class A Common Stock",
+   "marketCap": 5155364464.0
+  },
+  {
+   "ticker": "VKTX",
+   "company": "Viking Therapeutics Inc. Common Stock",
+   "marketCap": 5154446879.0
+  },
+  {
+   "ticker": "NICE",
+   "company": "NICE Ltd American Depositary Shares",
+   "marketCap": 5153260565.0
+  },
+  {
+   "ticker": "REYN",
+   "company": "Reynolds Consumer Products Inc. Common Stock",
+   "marketCap": 5151774410.0
+  },
+  {
+   "ticker": "BILI",
+   "company": "Bilibili Inc. American Depositary Shares",
+   "marketCap": 5151551395.0
+  },
+  {
+   "ticker": "CVCO",
+   "company": "Cavco Industries Inc. Common Stock When Issued",
+   "marketCap": 5143049622.0
+  },
+  {
+   "ticker": "CRUS",
+   "company": "Cirrus Logic Inc. Common Stock",
+   "marketCap": 5138783079.0
+  },
+  {
+   "ticker": "PECO",
+   "company": "Phillips Edison & Company Inc. Common Stock",
+   "marketCap": 5116140000.0
+  },
+  {
+   "ticker": "VEON",
+   "company": "VEON Ltd. ADS",
+   "marketCap": 5108812057.0
+  },
+  {
+   "ticker": "LSTR",
+   "company": "Landstar System Inc. Common Stock",
+   "marketCap": 5087690767.0
+  },
+  {
+   "ticker": "OTEX",
+   "company": "Open Text Corporation Common Shares",
+   "marketCap": 5079584223.0
+  },
+  {
+   "ticker": "CAKE",
+   "company": "Cheesecake Factory Incorporated (The) Common Stock",
+   "marketCap": 5047362012.0
+  },
+  {
+   "ticker": "SSRM",
+   "company": "SSR Mining Inc. Common Stock",
+   "marketCap": 5017039739.0
+  },
+  {
+   "ticker": "PTCT",
+   "company": "PTC Therapeutics Inc. Common Stock",
+   "marketCap": 5004302612.0
+  },
+  {
+   "ticker": "MMYT",
+   "company": "MakeMyTrip Limited Ordinary Shares",
+   "marketCap": 5002980232.0
+  },
+  {
+   "ticker": "BCPC",
+   "company": "Balchem Corporation Common Stock",
+   "marketCap": 5000479705.0
+  },
+  {
+   "ticker": "SIMO",
+   "company": "Silicon Motion Technology Corporation American Depositary Shares",
+   "marketCap": 4981458804.0
+  },
+  {
+   "ticker": "PLXS",
+   "company": "Plexus Corp. Common Stock",
+   "marketCap": 4952833934.0
+  },
+  {
+   "ticker": "EWTX",
+   "company": "Edgewise Therapeutics Inc. Common Stock",
+   "marketCap": 4911396748.0
+  },
+  {
+   "ticker": "RRR",
+   "company": "Red Rock Resorts Inc. Class A Common Stock",
+   "marketCap": 4906786811.0
+  },
+  {
+   "ticker": "IRDM",
+   "company": "Iridium Communications Inc Common Stock",
+   "marketCap": 4880105280.0
+  },
+  {
+   "ticker": "IBRX",
+   "company": "ImmunityBio Inc. Common Stock",
+   "marketCap": 4877642545.0
+  },
+  {
+   "ticker": "CAR",
+   "company": "Avis Budget Group Inc. Common Stock",
+   "marketCap": 4820432435.0
+  },
+  {
+   "ticker": "IONS",
+   "company": "Ionis Pharmaceuticals Inc. Common Stock",
+   "marketCap": 4819815194.0
+  },
+  {
+   "ticker": "ADPT",
+   "company": "Adaptive Biotechnologies Corporation Common Stock",
+   "marketCap": 4817450413.0
+  },
+  {
+   "ticker": "CAI",
+   "company": "Caris Life Sciences Inc. Common Stock",
+   "marketCap": 4816545745.0
+  },
+  {
+   "ticker": "PEGA",
+   "company": "Pegasystems Inc. Common Stock",
+   "marketCap": 4792068598.0
+  },
+  {
+   "ticker": "OMAB",
+   "company": "Grupo Aeroportuario del Centro Norte S.A.B. de C.V. ADS",
+   "marketCap": 4745056797.0
+  },
+  {
+   "ticker": "OPCH",
+   "company": "Option Care Health Inc. Common Stock",
+   "marketCap": 4724682664.0
+  },
+  {
+   "ticker": "NSIT",
+   "company": "Insight Enterprises Inc. Common Stock",
+   "marketCap": 4712815210.0
+  },
+  {
+   "ticker": "VSEC",
+   "company": "VSE Corporation Common Stock",
+   "marketCap": 4699706756.0
+  },
+  {
+   "ticker": "LKQ",
+   "company": "LKQ Corporation Common Stock",
+   "marketCap": 4688294280.0
+  },
+  {
+   "ticker": "MEOH",
+   "company": "Methanex Corporation Common Stock",
+   "marketCap": 4675896056.0
+  },
+  {
+   "ticker": "SHC",
+   "company": "Sotera Health Company Common Stock",
+   "marketCap": 4644357556.0
+  },
+  {
+   "ticker": "SFM",
+   "company": "Sprouts Farmers Market Inc. Common Stock",
+   "marketCap": 4637456888.0
+  },
+  {
+   "ticker": "ACIW",
+   "company": "ACI Worldwide Inc. Common Stock",
+   "marketCap": 4604940875.0
+  },
+  {
+   "ticker": "CHEF",
+   "company": "The Chefs' Warehouse Inc. Common Stock",
+   "marketCap": 4599678178.0
+  },
+  {
+   "ticker": "SYNA",
+   "company": "Synaptics Incorporated Common Stock $0.001 Par Value",
+   "marketCap": 4590232739.0
+  },
+  {
+   "ticker": "TNGX",
+   "company": "Tango Therapeutics Inc.",
+   "marketCap": 4576983872.0
+  },
+  {
+   "ticker": "GRFS",
+   "company": "Grifols S.A. American Depositary Shares",
+   "marketCap": 4558489040.0
+  },
+  {
+   "ticker": "CCC",
+   "company": "CCC Intelligent Solutions Holdings Inc. Common Stock",
+   "marketCap": 4556927436.0
+  },
+  {
+   "ticker": "NOVT",
+   "company": "Novanta Inc. Common Stock",
+   "marketCap": 4542972594.0
+  },
+  {
+   "ticker": "GRAL",
+   "company": "GRAIL Inc. Common Stock",
+   "marketCap": 4516450077.0
+  },
+  {
+   "ticker": "DOX",
+   "company": "Amdocs Limited Ordinary Shares",
+   "marketCap": 4476073107.0
+  },
+  {
+   "ticker": "LAUR",
+   "company": "Laureate Education Inc. Common Stock",
+   "marketCap": 4471469748.0
+  },
+  {
+   "ticker": "MGNI",
+   "company": "Magnite Inc. Common Stock",
+   "marketCap": 4441729940.0
+  },
+  {
+   "ticker": "LUMN",
+   "company": "Lumen Technologies Inc. Common Stock",
+   "marketCap": 4428328298.0
+  },
+  {
+   "ticker": "COGT",
+   "company": "Cogent Biosciences Inc. Common Stock",
+   "marketCap": 4426418859.0
+  },
+  {
+   "ticker": "GLNG",
+   "company": "Golar Lng Ltd",
+   "marketCap": 4413545748.0
+  },
+  {
+   "ticker": "LFTO",
+   "company": "Liftoff Mobile Inc. Common Stock",
+   "marketCap": 4405550890.0
+  },
+  {
+   "ticker": "VRDN",
+   "company": "Viridian Therapeutics Inc. Common Stock",
+   "marketCap": 4375407040.0
+  },
+  {
+   "ticker": "FELE",
+   "company": "Franklin Electric Co. Inc. Common Stock",
+   "marketCap": 4374199862.0
+  },
+  {
+   "ticker": "EXPO",
+   "company": "Exponent Inc. Common Stock",
+   "marketCap": 4367217284.0
+  },
+  {
+   "ticker": "CRSP",
+   "company": "CRISPR Therapeutics AG Common Shares",
+   "marketCap": 4323326235.0
+  },
+  {
+   "ticker": "ITRI",
+   "company": "Itron Inc. Common Stock",
+   "marketCap": 4318059235.0
+  },
+  {
+   "ticker": "IPAR",
+   "company": "Interparfums Inc. Common Stock",
+   "marketCap": 4315075988.0
+  },
+  {
+   "ticker": "BLLN",
+   "company": "BillionToOne Inc. Class A Common Stock",
+   "marketCap": 4307858044.0
+  },
+  {
+   "ticker": "PBLS",
+   "company": "Parabilis Medicines Inc. Common Stock",
+   "marketCap": 4254475556.0
+  },
+  {
+   "ticker": "MYRG",
+   "company": "MYR Group Inc. Common Stock",
+   "marketCap": 4187553652.0
+  },
+  {
+   "ticker": "RLAY",
+   "company": "Relay Therapeutics Inc. Common Stock",
+   "marketCap": 4178343578.0
+  },
+  {
+   "ticker": "UFPI",
+   "company": "UFP Industries Inc. Common Stock",
+   "marketCap": 4172721913.0
+  },
+  {
+   "ticker": "ICUI",
+   "company": "ICU Medical Inc. Common Stock",
+   "marketCap": 4152176636.0
+  },
+  {
+   "ticker": "ROAD",
+   "company": "Construction Partners Inc. Class A Common Stock",
+   "marketCap": 4150882846.0
+  },
+  {
+   "ticker": "CDNA",
+   "company": "CareDx Inc. Common Stock",
+   "marketCap": 4146151243.0
+  },
+  {
+   "ticker": "MBX",
+   "company": "MBX Biosciences Inc. Common Stock",
+   "marketCap": 4118987182.0
+  },
+  {
+   "ticker": "EQPT",
+   "company": "EquipmentShare.com Inc Class A Common Stock",
+   "marketCap": 4118204144.0
+  },
+  {
+   "ticker": "DFTX",
+   "company": "Definium Therapeutics Inc. Common Shares",
+   "marketCap": 4113843047.0
+  },
+  {
+   "ticker": "LBTYB",
+   "company": "Liberty Global Ltd. Class B Common Shares",
+   "marketCap": 4105037458.0
+  },
+  {
+   "ticker": "MAT",
+   "company": "Mattel Inc. Common Stock",
+   "marketCap": 4091215000.0
+  },
+  {
+   "ticker": "DOO",
+   "company": "BRP Inc. Common Subordinate Voting Shares",
+   "marketCap": 4045286956.0
+  },
+  {
+   "ticker": "WING",
+   "company": "Wingstop Inc. Common Stock",
+   "marketCap": 4036597975.0
+  },
+  {
+   "ticker": "GNTX",
+   "company": "Gentex Corporation Common Stock",
+   "marketCap": 4028506244.0
+  },
+  {
+   "ticker": "JOYY",
+   "company": "JOYY Inc. American Depositary Shares",
+   "marketCap": 4006155000.0
+  },
+  {
+   "ticker": "SRAD",
+   "company": "Sportradar Group AG Class A Ordinary Shares",
+   "marketCap": 3990494259.0
+  },
+  {
+   "ticker": "XENE",
+   "company": "Xenon Pharmaceuticals Inc. Common Shares",
+   "marketCap": 3970211830.0
+  },
+  {
+   "ticker": "GTX",
+   "company": "Garrett Motion Inc. Common Stock",
+   "marketCap": 3968098533.0
+  },
+  {
+   "ticker": "BATRA",
+   "company": "Atlanta Braves Holdings Inc. Series A Common Stock",
+   "marketCap": 3926055104.0
+  },
+  {
+   "ticker": "APPN",
+   "company": "Appian Corporation Class A Common Stock",
+   "marketCap": 3920375998.0
+  },
+  {
+   "ticker": "DORM",
+   "company": "Dorman Products Inc. Common Stock",
+   "marketCap": 3915037808.0
+  },
+  {
+   "ticker": "PTEN",
+   "company": "Patterson-UTI Energy Inc. Common Stock",
+   "marketCap": 3908013619.0
+  },
+  {
+   "ticker": "TRMD",
+   "company": "TORM plc Class A Common Stock",
+   "marketCap": 3878146355.0
+  },
+  {
+   "ticker": "CAMT",
+   "company": "Camtek Ltd. Ordinary Shares",
+   "marketCap": 3874706047.0
+  },
+  {
+   "ticker": "AMLX",
+   "company": "Amylyx Pharmaceuticals Inc. Common Stock",
+   "marketCap": 3859458378.0
+  },
+  {
+   "ticker": "MXL",
+   "company": "MaxLinear Inc. Common Stock",
+   "marketCap": 3857945339.0
+  },
+  {
+   "ticker": "IRON",
+   "company": "Disc Medicine Inc. Common Stock",
+   "marketCap": 3785354787.0
+  },
+  {
+   "ticker": "TARS",
+   "company": "Tarsus Pharmaceuticals Inc. Common Stock",
+   "marketCap": 3770395561.0
+  },
+  {
+   "ticker": "EXTR",
+   "company": "Extreme Networks Inc. Common Stock",
+   "marketCap": 3758619170.0
+  },
+  {
+   "ticker": "PTRN",
+   "company": "Pattern Group Inc. Series A Common Stock",
+   "marketCap": 3748705499.0
+  },
+  {
+   "ticker": "ARQT",
+   "company": "Arcutis Biotherapeutics Inc. Common Stock",
+   "marketCap": 3730423474.0
+  },
+  {
+   "ticker": "FIZZ",
+   "company": "National Beverage Corp. Common Stock",
+   "marketCap": 3710910571.0
+  },
+  {
+   "ticker": "LBTYA",
+   "company": "Liberty Global Ltd. Class A Common Shares",
+   "marketCap": 3691209795.0
+  },
+  {
+   "ticker": "BATRK",
+   "company": "Atlanta Braves Holdings Inc. Series C Common Stock",
+   "marketCap": 3682893814.0
+  },
+  {
+   "ticker": "IRTC",
+   "company": "iRhythm Holdings Inc. Common Stock",
+   "marketCap": 3661352281.0
+  },
+  {
+   "ticker": "LBTYK",
+   "company": "Liberty Global Ltd. Class C Common Shares",
+   "marketCap": 3661294542.0
+  },
+  {
+   "ticker": "RGTI",
+   "company": "Rigetti Computing Inc. Common Stock",
+   "marketCap": 3654066972.0
+  },
+  {
+   "ticker": "AVPT",
+   "company": "AvePoint Inc. Class A Common Stock",
+   "marketCap": 3647981687.0
+  },
+  {
+   "ticker": "FA",
+   "company": "First Advantage Corporation Common Stock",
+   "marketCap": 3644049894.0
+  },
+  {
+   "ticker": "AXGN",
+   "company": "Axogen Inc. Common Stock",
+   "marketCap": 3643573615.0
+  },
+  {
+   "ticker": "MBLY",
+   "company": "Mobileye Global Inc. Class A Common Stock",
+   "marketCap": 3638735557.0
+  },
+  {
+   "ticker": "ELVN",
+   "company": "Enliven Therapeutics Inc. Common Stock",
+   "marketCap": 3638543326.0
+  },
+  {
+   "ticker": "HTFL",
+   "company": "Heartflow Inc. Common Stock",
+   "marketCap": 3630635145.0
+  },
+  {
+   "ticker": "ABCL",
+   "company": "AbCellera Biologics Inc. Common Shares",
+   "marketCap": 3612393930.0
+  },
+  {
+   "ticker": "ASO",
+   "company": "Academy Sports and Outdoors Inc. Common Stock",
+   "marketCap": 3606684548.0
+  },
+  {
+   "ticker": "DNLI",
+   "company": "Denali Therapeutics Inc. Common Stock",
+   "marketCap": 3600125663.0
+  },
+  {
+   "ticker": "LGN",
+   "company": "Legence Corp. Class A Common stock",
+   "marketCap": 3561873108.0
+  },
+  {
+   "ticker": "PLSE",
+   "company": "Pulse Biosciences Inc Common Stock (DE)",
+   "marketCap": 3548000094.0
+  },
+  {
+   "ticker": "DLO",
+   "company": "DLocal Limited Class A Common Shares",
+   "marketCap": 3542132792.0
+  },
+  {
+   "ticker": "APLD",
+   "company": "Applied Digital Corporation Common Stock",
+   "marketCap": 3516762438.0
+  },
+  {
+   "ticker": "COLM",
+   "company": "Columbia Sportswear Company Common Stock",
+   "marketCap": 3515719904.0
+  },
+  {
+   "ticker": "DYN",
+   "company": "Dyne Therapeutics Inc. Common Stock",
+   "marketCap": 3510694752.0
+  },
+  {
+   "ticker": "FLY",
+   "company": "Firefly Aerospace Inc. Common Stock",
+   "marketCap": 3505536715.0
+  },
+  {
+   "ticker": "FRVO",
+   "company": "Fervo Energy Company Class A common stock",
+   "marketCap": 3484196250.0
+  },
+  {
+   "ticker": "QBTS",
+   "company": "D-Wave Quantum Inc. Common Stock",
+   "marketCap": 3478666059.0
+  },
+  {
+   "ticker": "DIOD",
+   "company": "Diodes Incorporated Common Stock",
+   "marketCap": 3449915873.0
+  },
+  {
+   "ticker": "PRVA",
+   "company": "Privia Health Group Inc. Common Stock",
+   "marketCap": 3434411528.0
+  },
+  {
+   "ticker": "SLS",
+   "company": "SELLAS Life Sciences Group Inc. Common Stock",
+   "marketCap": 3418738348.0
+  },
+  {
+   "ticker": "XERS",
+   "company": "Xeris Biopharma Holdings Inc. Common Stock",
+   "marketCap": 3382691204.0
+  },
+  {
+   "ticker": "SGRY",
+   "company": "Surgery Partners Inc. Common Stock",
+   "marketCap": 3379353178.0
+  },
+  {
+   "ticker": "INTA",
+   "company": "Intapp Inc. Common Stock",
+   "marketCap": 3356563799.0
+  },
+  {
+   "ticker": "ALRM",
+   "company": "Alarm.com Holdings Inc. Common Stock",
+   "marketCap": 3287272827.0
+  }
+ ]
+}
